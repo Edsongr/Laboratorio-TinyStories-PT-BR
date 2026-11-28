@@ -4,7 +4,13 @@ Laboratório para replicar, em PT-BR, o estudo **TinyStories** (Eldan & Li, 2023
 
 > **Neste repositório:** código ([datagen/](datagen/), [treino/](treino/)), análise ([analise.md](analise.md)),
 > relatório ([relatorio/](relatorio/)), resultados das avaliações ([testes/](testes/)) e logs de treino
-> ([runs/](runs/), sem os pesos). Os **modelos** (pré-treino e SFT) e os **dados gerados** estão no Hugging Face.
+> ([runs/](runs/), sem os pesos). Os **modelos** (pré-treino e SFT) e os **dados gerados** estão no Hugging Face,
+> na coleção [lab-tiny-ptbr](https://huggingface.co/collections/edsongr/lab-tiny-ptbr-6b0ab914f9d501e3a82a641b):
+> o dataset [edsongr/lab-tiny-ptbr-dados](https://huggingface.co/datasets/edsongr/lab-tiny-ptbr-dados) e os modelos
+> [1M](https://huggingface.co/edsongr/lab-tiny-ptbr-1M), [3M](https://huggingface.co/edsongr/lab-tiny-ptbr-3M),
+> [7M](https://huggingface.co/edsongr/lab-tiny-ptbr-7M), [9M](https://huggingface.co/edsongr/lab-tiny-ptbr-9M),
+> [13M](https://huggingface.co/edsongr/lab-tiny-ptbr-13M), [22M](https://huggingface.co/edsongr/lab-tiny-ptbr-22M) e
+> [33M](https://huggingface.co/edsongr/lab-tiny-ptbr-33M).
 > Para rodar os scripts, baixe os dados para `dataset_lab/data/` e os pesos para `runs/`.
 
 ## Objetivo
@@ -33,7 +39,7 @@ Também existe a família `largura` (8 camadas em todos os modelos, variando só
 
 ## Resultados
 
-A análise completa está em [analise.md](analise.md). Os gráficos estão em [relatorio/relatorio.html](relatorio/relatorio.html): abra no navegador, e Ctrl+P exporta em PDF.
+A análise completa está em [analise.md](analise.md). Os gráficos estão no [relatório online](https://edsongr.github.io/Laboratorio-TinyStories-PT-BR/relatorio/relatorio.html) (o arquivo é o [relatorio/relatorio.html](relatorio/relatorio.html); Ctrl+P exporta em PDF).
 
 | Modelo | Perda de validação (pré-treino) | Perda (SFT) | Nota média do avaliador LLM (1 a 5) | Coerência | Adequação ao público | Palavras pedidas usadas |
 |---|---|---|---|---|---|---|
@@ -263,5 +269,5 @@ lab_tiny/
 ## Licença
 
 - **Código:** MIT (arquivo [LICENSE](LICENSE)).
-- **Modelos e dataset publicados no Hugging Face:** Apache-2.0. Os dados de treino gerados neste estudo vieram do Gemma 3, cujos termos de uso não reivindicam direitos sobre as saídas.
+- **Modelos e dataset publicados no [Hugging Face](https://huggingface.co/collections/edsongr/lab-tiny-ptbr-6b0ab914f9d501e3a82a641b):** Apache-2.0. Os dados de treino gerados neste estudo vieram do Gemma 3, cujos termos de uso não reivindicam direitos sobre as saídas.
 - **Fontes externas:** o Boakpe/historinhas (Apache-2.0) e o DominuZ/TinyStories-pt-BR (CDLA-Sharing-1.0) continuam com as licenças originais. Este repositório não redistribui os textos deles.
