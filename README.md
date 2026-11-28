@@ -63,7 +63,7 @@ Meta: **~3 GB de texto único** (medido em bytes UTF-8 só do campo de texto, se
 | DominuZ/TinyStories-pt-BR | **995,7 MB** (de 2.038,3 MB) | 1.038.387 (de 2.119.489 do `train`) | 3 a 4 anos (vocabulário) | extraído |
 | **Total** | **3.001,3 MB** | **2.500.876** | | |
 
-Números depois da remoção de quase-duplicatas, em 23/11/2026. O corpus final, pronto para o treino, está em [dataset_lab/data/corpus_3gb/](dataset_lab/data/corpus_3gb/).
+Números depois da remoção de quase-duplicatas, em 23/11/2026. O corpus final, pronto para o treino, está em `dataset_lab/data/corpus_3gb/`.
 
 ### Remoção de quase-duplicatas
 
@@ -82,9 +82,9 @@ O TinyStories perdeu 40 MB no dedup. Para repor, extraímos uma etapa a mais (`s
 Histórias e textos de fatos históricos gerados por um modelo maior, seguindo a receita do TinyStories: palavras obrigatórias sorteadas de um vocabulário básico, além de personagens, cenário, tom, conflito, final, estilo e público. Scripts em [datagen/](datagen/).
 
 - **Pastas:**
-  - [dataset_lab/data/tiny_runpod_sls/](dataset_lab/data/tiny_runpod_sls/): 979,7 MB, 493.620 registros, gerados com `RedHatAI/gemma-3-12b-it-quantized.w4a16` (vLLM no RunPod Serverless). Etapas `stage_01_0MB-250MB`, `stage_02_250MB-500MB` e `stage_03_500MB-1GB`.
-  - [dataset_lab/data/tiny/](dataset_lab/data/tiny/): 25,9 MB, 15.154 registros, gerados com `gemma3:27b-it-q8_0` (Ollama) e `gemini-3.5-flash-lite` (Batch API).
-  - [dataset_lab/data/tiny_backup_runpod/](dataset_lab/data/tiny_backup_runpod/): cópia de uma parte de `tiny/`. Todos os 7.433 registros já estão em `tiny/`, então **não deve entrar na contagem nem no treino**.
+  - `dataset_lab/data/tiny_runpod_sls/`: 979,7 MB, 493.620 registros, gerados com `RedHatAI/gemma-3-12b-it-quantized.w4a16` (vLLM no RunPod Serverless). Etapas `stage_01_0MB-250MB`, `stage_02_250MB-500MB` e `stage_03_500MB-1GB`.
+  - `dataset_lab/data/tiny/`: 25,9 MB, 15.154 registros, gerados com `gemma3:27b-it-q8_0` (Ollama) e `gemini-3.5-flash-lite` (Batch API).
+  - `dataset_lab/data/tiny_backup_runpod/`: cópia de uma parte de `tiny/`. Todos os 7.433 registros já estão em `tiny/`, então **não deve entrar na contagem nem no treino**.
 - **Formato:** JSONL com `id`, `type` (`historia` ou `fato_historico`), `text`, `meta` (público, palavras, tom...), `prompt`, `model`. Nos arquivos, os metadados e o prompt ocupam espaço: os 1,6 GB em disco de `tiny_runpod_sls` têm 980 MB de texto.
 - **Duplicatas:** nenhuma cópia exata nem quase-duplicata entre `tiny_runpod_sls` e `tiny`.
 - **Mistura por tipo:** 50% histórias (503 MB) e 50% fatos históricos narrados de forma simples (503 MB).
@@ -119,7 +119,7 @@ Medidas de uma amostra de `stage_03`:
 - **Tamanho:** 1.255.240 exemplos, um único split `train`, arquivo `historinhas_train.json` com 1,63 GB (1,45 GB de dados, contando todas as colunas).
 - **Colunas:** `titulo`, `tema`, `personagem`, `moral`, `cenario`, `tonalidade`, `texto`. O treino usa só `texto`.
 - **Licença:** Apache-2.0.
-- **Uso neste estudo:** 1.000 MB do campo `texto` (953.715 histórias sorteadas; 94 rejeitadas pelos filtros, quase todas por caracteres de outro alfabeto), salvo em [dataset_lab/data/ext_historinhas/](dataset_lab/data/ext_historinhas/) (revisão `5c9e42e`).
+- **Uso neste estudo:** 1.000 MB do campo `texto` (953.715 histórias sorteadas; 94 rejeitadas pelos filtros, quase todas por caracteres de outro alfabeto), salvo em `dataset_lab/data/ext_historinhas/` (revisão `5c9e42e`).
 
 **Faixa etária (estimada, o dataset não informa).** Numa amostra de 100 textos: cerca de 260 palavras por texto, 10,4 palavras por frase e 4,77 letras por palavra. São fábulas com moral explícita (empatia, perdão, resiliência), protagonistas animais ou profissionais e diálogos entre aspas. O vocabulário é um pouco mais rico que o do TinyStories ("cabisbaixos", "nutritivas", "hieróglifos"). Classificação: **~5 a 10 anos**, nível de livro ilustrado e primeiros leitores. Não é material para pré-adolescentes.
 
@@ -132,7 +132,7 @@ Medidas de uma amostra de `stage_03`:
 - **Licença:** CDLA-Sharing-1.0, a mesma do TinyStories. Dados derivados precisam manter essa licença.
 - **Atribuição:** o autor pede que quem usar o dataset cite o trabalho original do TinyStories (Eldan e Li, 2023) e a tradução para o português (Schneider, 2026). Os dois estão nas [Referências](#referências).
 - **Limitações (do próprio cartão):** é tradução automática, conferida por amostragem. Há erros raros de gênero e de palavra. Os textos originais foram gerados por GPT-3.5/GPT-4 e herdam os vieses desses modelos.
-- **Uso neste estudo:** 995,7 MB do campo `text`, com 1.038.387 contos sorteados do `train`. Foram extraídos 1.040 MB e descartados: 27.443 cópias exatas (o TinyStories original tem histórias repetidas), 40.513 quase-duplicatas e 46 textos rejeitados pelos filtros, salvo em [dataset_lab/data/ext_tinystories_ptbr/](dataset_lab/data/ext_tinystories_ptbr/) (revisão `355be24`). O split `validation` inteiro (21.990 contos) fica em `ext_tinystories_ptbr/validation/`, fora das etapas: serve de avaliação externa e não entra no treino.
+- **Uso neste estudo:** 995,7 MB do campo `text`, com 1.038.387 contos sorteados do `train`. Foram extraídos 1.040 MB e descartados: 27.443 cópias exatas (o TinyStories original tem histórias repetidas), 40.513 quase-duplicatas e 46 textos rejeitados pelos filtros, salvo em `dataset_lab/data/ext_tinystories_ptbr/` (revisão `355be24`). O split `validation` inteiro (21.990 contos) fica em `ext_tinystories_ptbr/validation/`, fora das etapas: serve de avaliação externa e não entra no treino.
 
 **Faixa etária:** **3 a 4 anos**. O TinyStories original foi gerado só com palavras que uma criança de 3 a 4 anos entende. Numa amostra de 100 contos: ~137 palavras por texto, 9,4 palavras por frase e 4,49 letras por palavra (o vocabulário mais simples das três fontes).
 
