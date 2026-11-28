@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+*.pt
+*.bin
+*.tar
+*.tar.gz
+dataset_lab/data/*
+!dataset_lab/data/treino/
+dataset_lab/data/treino/*
+!dataset_lab/data/treino/tokenizers/

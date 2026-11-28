@@ -1,0 +1,15 @@
+{
+  "name": "33M",
+  "vocab_size": 8192,
+  "block_size": 1024,
+  "n_layer": 9,
+  "n_head": 8,
+  "n_embd": 512,
+  "dropout": 0.0,
+  "rope_theta": 10000.0,
+  "lr": 0.0006,
+  "familia": "estudo",
+  "tokenizer": "dataset_lab/data/treino/tokenizers/bpe_8k",
+  "params_total": 32515584,
+  "params_sem_embedding": 28321280
+}

@@ -1,0 +1,15 @@
+{
+  "name": "22M",
+  "vocab_size": 8192,
+  "block_size": 1024,
+  "n_layer": 11,
+  "n_head": 6,
+  "n_embd": 384,
+  "dropout": 0.0,
+  "rope_theta": 10000.0,
+  "lr": 0.0008,
+  "familia": "estudo",
+  "tokenizer": "dataset_lab/data/treino/tokenizers/bpe_8k",
+  "params_total": 22618752,
+  "params_sem_embedding": 19473024
+}

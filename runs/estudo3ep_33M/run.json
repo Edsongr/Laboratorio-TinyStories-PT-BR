@@ -1,0 +1,28 @@
+{
+  "config": {
+    "name": "33M",
+    "vocab_size": 8192,
+    "block_size": 1024,
+    "n_layer": 9,
+    "n_head": 8,
+    "n_embd": 512,
+    "dropout": 0.0,
+    "rope_theta": 10000.0,
+    "lr": 0.0006
+  },
+  "params_total": 32515584,
+  "params_sem_embedding": 28321280,
+  "data": "/workspace/lab_tiny/dataset_lab/data/treino/tokens/bpe_8k",
+  "train_tokens_disponiveis": 675682304,
+  "epochs": 3.0,
+  "total_steps": 30930,
+  "tokens_por_passo": 65536,
+  "micro_batch": 32,
+  "accum": 2,
+  "lr_max": 0.0006,
+  "lr_min": 5.9999999999999995e-05,
+  "warmup": 618,
+  "seed": 1337,
+  "device": "cuda",
+  "dtype": "bfloat16"
+}

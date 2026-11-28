@@ -1,0 +1,4 @@
+torch>=2.4
+tokenizers>=0.20
+numpy
+httpx

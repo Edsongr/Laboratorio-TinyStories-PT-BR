@@ -1,0 +1,15 @@
+{
+  "name": "7M",
+  "vocab_size": 8192,
+  "block_size": 1024,
+  "n_layer": 8,
+  "n_head": 4,
+  "n_embd": 224,
+  "dropout": 0.0,
+  "rope_theta": 10000.0,
+  "lr": 0.0015,
+  "familia": "largura",
+  "tokenizer": "dataset_lab/data/treino/tokenizers/bpe_8k",
+  "params_total": 6655712,
+  "params_sem_embedding": 4820704
+}

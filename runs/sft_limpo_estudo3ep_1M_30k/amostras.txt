@@ -1,0 +1,2715 @@
+
+===== passo 200 =====
+[PEDIDO]
+Tipo: história
+Público: crianças de 9 a 11 anos
+Palavras: história, sair, perigoso
+Personagens: Lorenzo, um jabuti chamado Floquinho
+Cenário: uma loja de bicicletas
+Tom: inspirador
+Estilo: narração em terceira pessoa com alguns diálogos
+Problema: o dinheiro do cofrinho não dá
+Características: final triste, por quê
+Final: triste ou agridoce
+Tamanho: curta
+[GERADO]
+Lorenzo, a gatinha, era um jabuti muito especial. Ele morava no mercado com seus primos. As pessoas iam comprar coisas, mas nada funcionava.
+
+— Preciso comprar uma bicicleta sozinha!, disse Lorenzo, quase chorando.
+
+Floquinho, a gatinha, veio correndo. Ela era pequena, mas adorava observar as pessoas. Mas o dinheiro do cofrinho ficaria demorado porque ela precisava de um dinheiro.
+
+— Preciso levar a bicicleta!, disse Floquinho, preocupada.
+
+Feijão ficou triste. Ele queria tanto comprar o dinheiro. Mas sabia que não podia comprar. Então, viu uma menina triste. O dinheiro não dava para comprar um brinquedo.
+
+— Quero comprar um carrinho!, pensou Feijão.
+
+— Quem é esse dinheiro?, perguntou Larissa.
+
+De repente, a bicicleta voou para longe. Um menino triste.
+
+— Não consigo comprar o carrinho! — respondeu ele.
+
+O menino ficou triste. Ele queria tanto um carrinho. Então, começou a brincar com ele. Com a bicicleta, seu carrinho estava cheio de dinheiro.
+
+— Posso pedir uma bicicleta!, ofereceu o menino.
+
+O menino ficou feliz. O menino ficou feliz. Ficou contente por ter esquecido do dinheiro. Agora tinha muita alegria.
+
+— Eu quero comprar um carrinho!, pensou Feijão.
+
+Então, a bicicleta começou a cair. A bicicleta ficou bem alta também! A bicicleta ficou segura. Tudo parecia perfeito.
+
+— Você pode ter dinheiro dele?, perguntou Lorenzo.
+
+— Claro!, respondeu o menino.
+
+E assim, o menino deu um presente especial. Foi um presente especial.
+---
+[PEDIDO]
+Tipo: história
+Público: adolescentes de 12 a 14 anos
+Palavras: piscina, puxar, sujo
+Personagens: um elefante chamado Zumzum, Alice, um lobo-guará chamado Zumzum
+Cenário: a praia
+Tom: de suspense leve
+Estilo: conto de fadas moderno
+Problema: perdeu o ônibus
+Características: cooperação, final triste
+Final: triste ou agridoce
+Tamanho: curta
+[GERADO]
+Hoje vamos falar de uma borboleta especial. Ela mora perto da praia.
+
+— Bom dia, Zumzum! Que legal! – disse Zumzum, enquanto ajudava a mamãe a preparar a praia.
+
+No meio da areia, um tucano muito esperto chegou correndo. Ele ia correndo com a vara.
+
+— Ai, ai, ai! Que pena! – falei eu, batendo as asas.
+
+Fiquei preocupada. A água estava fria e a água fria se abriu. Não estava certo de alguma coisa.
+
+— Ai, ai, ai! – exclamei.
+
+Zumzum pensou um pouco. Ele estava sozinho. Ele queria tanto ganhar o jogo.
+
+— Eu não vou desistir? – disse Zumzum, quase chorando.
+
+Zumzum voou até a beira do rio.
+
+— Calma! Ele vai passar! – disse Zumzum.
+
+Zumzum viu tudo. Ele estava brincando e tentou levantar. O tucano já estava ali.
+
+— Não se preocupe, Zumzum! – disse Zumzum.
+
+— Eu quero! – respondeu Zumzum.
+
+Zumzum ficou tristinho. Ele queria muito ganhar! Mas era tão difícil. Então, peguei a vara de bambu. Agora a vara estava um pouquinho triste.
+
+— Ai, ai, ai, ai! – disse Zumzum, triste.
+
+Zumzum sentiu um pouco de dor. Pegou a vara de bambu. Estava tudo bom!
+
+— Cuidado, Zumzum! – alertou Zumzum.
+
+Zumzum pegou a vara. Ele era forte!
+
+— Obrigada, Zumzum! – avisou Zumzum.
+
+— Obrigada, Zumzum! – respondeu Zumzum.
+
+Zumzum e Zumzum correram pra frente, junto com Zumzum.
+
+— Vocês dois! – disse Zumzum.
+
+Todos se abraçaram. Trabalhando juntos, conseguimos vencer uma aventura. Até o jabuti, o tucano, estava feliz. Ele aprendeu a nadar no mar. Era bom ajudar. E Zumzum sempre conseguiu. Ele estava feliz por ter ajudado.
+
+— Obrigada, Zumzum! – disse Zumzum.
+
+— De nada, Zumzum! – respondeu Zumzum.
+
+Akira abraçou Zumzum.
+
+— Agora você vai dormir! – disse Zumzum.
+
+Zumzum voltou para o balanço. As rodas voltaram.
+
+— Boa noite, Zumzum! – respondeu Zumzum.
+
+— Boa noite, Zumzum! – disse Zumzum.
+
+Zumzum fechou os olhinhos. Estava sono. Que bom estar aqui. Amanhã ela vai dormir. Boa noite!
+---
+[PEDIDO]
+Tipo: texto sobre história
+Tema: Marechal Rondon e as linhas telegráficas no interior do Brasil
+Foco: o que causou o acontecimento e quais foram as consequências
+Público: crianças de 6 a 8 anos
+Formato: uma criança conversando com um robô professor, em perguntas e respostas
+Analogia: a escola
+Palavra: varal
+Tom: emocionante
+Tamanho: longa
+[GERADO]
+Era uma vez, bem distante daqui, numa cidadezinha bem pequenininha, mas cheia de histórias. Era como se quase a gente pudesse falar com seus amigos da escola. As pessoas ficavam muito tristes porque precisavam mudar a forma como as pessoas se comunicariam. Mas como elas eram antes dele?
+
+— Meninos e meninas, quando elas eram muito sérios, eram amigas. Elas adoravam brincar na varanda, porque eles eram muito inteligentes e sempre a vontade deles.
+
+— Quem eram essas linhas, mas não sei que são importantes?
+
+— Exatamente! Imagina você, mas aí, meu amigo, seus amigos, a turma, e sabe? Quando o sol gira em torno dele, a gente tenta ajudar! Só que o mundo era tão assim que a vida era diferente.
+
+— E o que eles faziam, professora?
+
+— Eles eram muito inteligentes e inteligentes. Eles viviam com seus amigos, seus próprios amigos e seus “bich”, que eram importantes para ajudar os outros. Imaginem que vocês estão num ônibus cheio de gente. A escola está cheia de gente, que vai ao o ônibus, tá bom? Eles usavam roupas gostosas e outras coisas na escola. Era como um ônibus, cheio de gente que ia viajar lá fora.
+
+— Então, eles usavam a madeira, o que dizia “escos”.
+
+— Isso mesmo! Então, eles tinham que saber como as pessoas pensavam. E a ideia mais importante dele, que a gente não sabia exatamente o que estava acontecendo.
+
+— Isso aí! E as mulheres também queriam construir um novo lugar para plantar, sabe?
+
+— Que legal! Agora eu sei que existem pessoas em casa, porque eles foram livres, por quem morava aqui.
+
+— Verdade! E a bola do Marechal foi como um grande problema, cheio de desafios.
+
+— Eu sei, respondeu ela.
+
+— Então, antes que algumas pessoas pudessem conversar e tentar, elas começaram a ser mais justas e criativos. Elas inventaram o Marechal Redentor para a escola, a outra vez, a internet e a ideia de que elas fossem justas hoje.
+
+— Com essa ideia, a bola começou a aparecer!
+
+— Que legal! Depois disso, o Marechat?
+
+— Exatamente! O Marechal Rondon nos mostra que ter um lugar seguro e feliz o futuro entre os homens e mulheres, como a escola! E tudo isso que aconteceu com a ajuda de pessoas, como um monte de pedras e um ônibus cheio de gente!
+---
+[PEDIDO]
+Tipo: texto sobre história
+Tema: Isaac Newton e a gravidade
+Foco: como isso mudou a vida que temos hoje
+Público: adolescentes de 12 a 14 anos
+Formato: uma professora explicando para a turma, com perguntas dos alunos
+Analogia: uma corrida
+Palavra: sonho
+Tom: emocionante
+Tamanho: média
+[GERADO]
+— Olá! Meu nome é Karll, e eu sou a Ana, que mora no campo.
+
+— Olá, Ana! Meu nome é Biciclo, e moro numa cidade bem distante daqui. Estou um pouquinho triste, mas feliz.
+
+— Vovô, por que aquele pássaro parece tão sozinho? Ele parece preocupado.
+
+— Porque ele tinha uma vontade de voar, meu querido. Queria muito um animalzinho gigante, uma coruja!
+
+— Nossa, que legal! Mas não posso ficar aqui?
+
+— Como assim, Leo? Dá para o alto. O sol estava forte e o céu era verde. As árvores eram pequenos e a chuva caía nas raízes.
+
+— Hum... — falei baixinho.
+
+— Então, você vai sentir um pouquinho. Mas como? É muito difícil chegar perto, como quando você vai cair e a gente precisa de ajuda.
+
+— Boa ideia! Vou levar meu bichinho de estimação!
+
+— Ah, sim, acho! Estou pensando… Mas não posso ficar bem perto de mim.
+
+— Não pode, Ana! Ele é muito grande e rápido.
+
+— Hummm... Ele é a gravidade! E não para você, eu… é grandão e forte!
+
+— Meu bichinho é grandão! Ele é branco e tem um bico grande.
+
+— Uau! Que divertido!
+
+— É como você! E a gravidade!
+
+— Vou dar um beijo bem forte!
+
+— E eu posso tentar ajudar!
+
+— Mas… não consigo. Preciso chegar mais rápido!
+
+— Calma, Bia! Com o papai, está tentando pegar o passarinho de estimação.
+
+— A gente vai pegar, mas ele está muito rápido!
+
+— O passarinho está chegando rápido.
+
+— A mamãe vai ficar aqui!
+
+— Vamos procurar o passarinho! Ele está aqui no campo!
+
+— Agora vou ajudar!
+
+— Deu um susto na mão.
+
+— Não tenha medo, Ana! O passarinho está voando!
+
+— Calma, Leo! Vamos brincar juntos!
+
+— Compramos a escada!
+
+— Olha, Ana! — disse o papai.
+
+— Vamos brincar! Agora vamos ficar cansados!
+
+— Sim! Para que ele não se machucarão!
+
+— Sim! Vamos voltar para o campo!
+
+— Sarns! Agora vamos brincar de novo!
+
+— Agora, vamos procurar ele!
+
+— É um dia legal! — disse o papai.
+
+— Vamos voltar para a árvore!
+
+— Boa ideia, Ana!
+
+— Agora, vamos ir para casa!
+
+— Eu vou ficar mais felizes!
+
+— Tenho certeza que vamos ficar juntos!
+
+— Boa ideia! Vamos procurar.
+
+— Boa noite, Ana! — disse o papai.
+
+— Boa noite, pai!
+
+— Já estava hora de dormir.
+
+— Boa noite!
+
+===== passo 400 =====
+[PEDIDO]
+Tipo: história
+Público: crianças de 9 a 11 anos
+Palavras: história, sair, perigoso
+Personagens: Lorenzo, um jabuti chamado Floquinho
+Cenário: uma loja de bicicletas
+Tom: inspirador
+Estilo: narração em terceira pessoa com alguns diálogos
+Problema: o dinheiro do cofrinho não dá
+Características: final triste, por quê
+Final: triste ou agridoce
+Tamanho: curta
+[GERADO]
+Era uma vez, no sertão, um menino chamado Lorenzo. Ele adorava ir à loja de bicicletas! Era um ônibus muito grande, cheio de ferramentas!
+
+— Mamãe, onde está o dinheiro? — perguntou Lorenzo, olhando pela janela.
+
+— Hoje é o dinheiro! Mas hoje... não consigo ficar pronto para muitos! — respondeu a mamãe.
+
+Lorenzo ficou tristinho. Ele queria comprar um carrinho novo. Mas então, ele viu o carrinho de brinquedos bem pequenininho. Era um carrinho moderno.
+
+— Que legal! Posso comprar aquele carrinho vermelho! — disse Lorenzo, animado.
+
+A loja voltou a andar de bicicleta! Todos correram para a loja, mas nada. Lorenzo ficou chateado. Era tão triste que ninguém queria mais comprar o carrinho.
+
+— Não quero ir ao mercado agora! — disse Lorenzo, olhando para o carrinho vermelho.
+
+A loja ficou fechada, mas Lorenzo sorriu. O carrinho era grandão. Lorenzo viu o carrinho vermelho quebrado.
+
+— Você vai embora mesmo? — perguntou Lorenzo, preocupado.
+
+— Não, Lorenzo — respondeu Lorenzo, aproximando-se.
+
+De repente, a biblioteca começou a cair! As bolas voavam por todo lado! Que confusão! Por isso, algumas pessoas começaram a chorar.
+
+— Ai, ai! Minha bicicleta caiu! — lamentou Lorenzo.
+
+De repente, a gente começou a chorar. Lorenzo ficou triste. Ele queria tanto comprar o carrinho vermelho no carrinho vermelho. O carrinho vermelho caiu no chão.
+
+— Oh, não! O carrinho vermelho! — exclamou Lorenzo.
+
+— Acho que ele está bem triste — explicou Lorenzo.
+
+— Eu não queria mais comprar o carrinho azul! — falou Lorenzo, pensativo. — Ele está tão tristinho hoje.
+
+Eles procuraram perto das bolas. Nada. A loja era cheia de brinquedos! Lorenzo ficou triste porque não era tão bom quanto os brinquedos. Ele queria brincar com o carrinho vermelho. Mas não podia.
+
+— Cadê ele, Lorenzo? — pediu Lorenzo, preocupado.
+
+— Não! Já está tarde, Lorenzo. — respondeu Lorenzo.
+
+Eles foram para a loja de bicicletas. Lá estavam o carrinho vermelho. Estava cheio de coisas.
+
+— Vamos comprar um novo carrinho vermelho! — disse Lorenzo, feliz.
+
+Eles pegaram um carrinho vermelho e correram de um lado para o outro. No caminho, estavam cansados. Lorenzo e Lorenzo estavam cansados. Eles tinham encontrado um carrinho vermelho.
+
+— Já está ficando tarde — disse Lorenzo. — É hora de irmos para a cama e eu vou te lembrar de onde vem.
+
+O carrinho vermelho não estava seguro. Sabia que eram amigos. E o carrinho vermelho estava perfeito para eles.
+
+— Vamos para a cama! — disse Lorenzo.
+
+Lorenzo fechou os olhinhos e fechou os olhinhos. Sentiu um aperto no coração. Mas, olhando para Lorenzo. Ele estava feliz.
+
+— Estou seguro! — disse Lorenzo.
+
+— Estou pronto pra ir! — respondeu Lorenzo, abraçando Lorenzo.
+
+— Boa noite, Lorenzo! — respondeu Lorenzo.
+
+Mas quando acordar, o carrinho azul estava cheio de água. E o carrinho vermelho continuava lá. Era seu carrinho azul! Era azul, mas agora estava lá. Lorenzo estava lá, olhando para o carrinho azul.
+
+— Pronto! — disse Lorenzo, aliviado.
+
+— Não se preocupe, Lorenzo! Agora ele vai voltar a ser seguro — respondeu Lorenzo, sorrindo.
+
+Lorenzo abriu os olhos. Sentiu um frio no coração. Olhou pela janela e para Lorenzo. Ele não sabia como era brincar sozinho.
+
+— Que divertido você se sentir triste — murmurou Lorenzo. — Às vezes, coisas inesperadas podem acontecer tudo.
+
+— Eu gosto de brincar de novo — disse Lorenzo.
+
+Lorenzo sorriu. Ele nunca tinha visto alguma coisa tão assim. Ele respirou fundo e continuou. A tarde passou.
+---
+[PEDIDO]
+Tipo: história
+Público: adolescentes de 12 a 14 anos
+Palavras: piscina, puxar, sujo
+Personagens: um elefante chamado Zumzum, Alice, um lobo-guará chamado Zumzum
+Cenário: a praia
+Tom: de suspense leve
+Estilo: conto de fadas moderno
+Problema: perdeu o ônibus
+Características: cooperação, final triste
+Final: triste ou agridoce
+Tamanho: curta
+[GERADO]
+Zumzum era uma girafa muito feliz. Ela morava num parque enorme, cheio de areia e água. Um dia, enquanto caminhava pela areia, viu algo estranho. Era um pequeno elefante!
+
+— Olá! — disse Zumzum. — Quero um amigo!
+
+— Sim! — respondeu Zumzum, balançando a tromba.
+
+Alice estava preocupada. Ela sabia que o elefante estava bravo.
+
+— O que aconteceu? — perguntou Alice, preocupada.
+
+Zumzum teve uma ideia! Ela tinha um chapéu de palha! Um chapéu vermelho, um chapéu engraçado e um chapéu azul.
+
+— O chapéu é meu! — falou Zumzum, com sua voz suave.
+
+Alice riu. Ela sabia que Zumzum era divertido, mas também sabia que precisava ser cuidadosa. Então, ela pediu à Nina para dar um presente especial.
+
+— Posso ajudar? — perguntou Zumzum.
+
+— Claro, querida! — respondeu Alice, sorrindo.
+
+De repente, uma girafa apareceu. Era a girafa! Ela estava carregando um chapéu engraçado, todo cheio de bolinhas!
+
+— Olá! — disse ela. — Eu perdi o chapéu!
+
+Zumzum e Alice ficaram com medo. Elas ficaram tristes. Então, todos se abraçaram.
+
+— Vamos pedir ajuda! — disse Zumzum.
+
+Alice assentiu. Ela adorava o chapéu azul. Zumzum estava quase chorando.
+
+— Eu só queria ajudar — disse Alice.
+
+Zumzum explicou:
+
+— Mas preciso fazer alguma coisa. É pra ajudar os amigos a ficarem fortes.
+
+Alice sorriu. Ela sabia que, mesmo quando as coisas não saem como planejado, não podemos deixar a gente ficar segura.
+
+— Aprendemos, Zumzum — confessou Alice.
+
+Zumzum continuou cuidando da girafa, mesmo com a mesma língua.
+
+— Sim! — disse Zumzum.
+
+Alice e Zumzum se abraçaram. Elas voltaram para casa felizes, prontos para um amigo.
+---
+[PEDIDO]
+Tipo: texto sobre história
+Tema: Marechal Rondon e as linhas telegráficas no interior do Brasil
+Foco: o que causou o acontecimento e quais foram as consequências
+Público: crianças de 6 a 8 anos
+Formato: uma criança conversando com um robô professor, em perguntas e respostas
+Analogia: a escola
+Palavra: varal
+Tom: emocionante
+Tamanho: longa
+[GERADO]
+— Professor Robô, por que você parece um avião grandão lá fora? Que tal falarmos sobre essa cara chamada Marechal Rondon? Esse avião era enorme e tinha uma coisa bem alta!
+
+— Olá, pequeno explorador! O Marechal Rondon foi um líder forte e inteligente. Ele era muito inteligente e poderoso! Ele teve uma ideia brilhante: construir uma casa de linhas bem velha, onde todo mundo pudesse usar coisas importantes!
+
+— O quê? Tipo, onde?
+
+— Calma, Ana. A vida era bem diferente. Um pai trabalha pra construir um quarto bem grande para o Brasil. Ele era cheio de coisas, mas era diferente. Um homem chamado Marechal Rondon era um homem muito inteligente, chamado Marechal Rondon. Ele descobriu coisas novas e criou um jeito especial de ter o que tinha errado, como quando a gente come pizza, e não dá pra comer bastante!
+
+— E o que aconteceu com o Marechal Rondon? Ele foi chamado de Marechal Rondon?
+
+— Quase isso! E aí ele começou a construir carros, estradas, pontes enormes… A vida era difícil! Mas Marn Turing queria viajar bastante para lugares diferentes, lá na Ásia, para saber onde estavam indo. Ele queria que o Brasil ficasse forte, sabe? Era como um grande brinquedo de brinquedo, sabe? Só que em vez de um castelo, ele podia passar muito tempo atrás.
+
+— Ah, entendi! Então, quando ele criou uma bandeira, foi lá que ele conseguiu construir um futuro melhor para todos os países. A bandeira dele foi construída durante muitos anos em muito tempo, dando um pouco para o trabalho da família.
+
+— Uau! Então, o Marechal Rondon ajudou a construir o Marechal Rondon e a nova cidade! Hoje, um homem esperto resolveu construir uma parte desse navio!
+
+— A primeira vez, a bandeira foi o primeiro a construir um futuro melhor. E depois, tudo foi um pouco mais fácil de construir, mais um lugar que o Brasil voltou a funcionar! Agora, quem sabe, construir um castelo novo, igual um carro de madeira, com ele e a bandeira!
+---
+[PEDIDO]
+Tipo: texto sobre história
+Tema: Isaac Newton e a gravidade
+Foco: como isso mudou a vida que temos hoje
+Público: adolescentes de 12 a 14 anos
+Formato: uma professora explicando para a turma, com perguntas dos alunos
+Analogia: uma corrida
+Palavra: sonho
+Tom: emocionante
+Tamanho: média
+[GERADO]
+— Meninos e meninas, hoje vamos conversar sobre um senhor chamado Isaac Newton. Ele era meio grandões e queria muito ter uma montanha enorme, bem lá longe, lá atrás, lá no interior da América do Sul.
+— Professora, por que o sol começou a se pôr? – perguntou Lucas, curioso.
+
+— Boa pergunta, Lucas! Antes, tudo era diferente. As pessoas usavam esse peso para conseguir uma montanha difícil, quase como um escorrega escorregadio. A montanha de cima, muito alta, estava lá, lá no alto.
+
+— E como ele descobriu isso? – questionou Sofia, curiosa.
+
+— Eles eram como os bloquinhos de montar, como se fossem pequenos cidadãos que usamos hoje. Só que, nesse caso, não existia como se fossem os bloquinhos de montar. Era como montar um castelo perfeito, mas só tinha algo parecido com as rodas de um castelo.
+
+— Uau! E o que eles faziam? – perguntou Pedro.
+
+— Bom, ele chamou a atenção deles! A gravidade era como um pedaço de árvore: a gravidade ainda precisa de um jeito mais fácil, para as pessoas ficarem mais longas e mais fortes. Sem a gravidade, não consigo chegar mais rápido, né? Era mais ou menos assim com as pessoas.
+
+— Nossa! Então, quando a gente consegue ver esses bloquinhos novos, dá pra ver o que tem feito? – perguntou Sofia.
+
+— Exatamente! E também ficou mais fácil ver as coisas funcionarem no nosso. E o que ele fez com a gravidade? Tudo começou com a gravidade de que ela dói, sabe? — explicou Lucas.
+
+— Nossa! E isso mudou o mundo! – exclamou Sofia.
+
+— É importante pensar nisso! E agora, você ainda está tudo pronto para crescer forte, vamos ver como a gravidade funciona! Agora, a montanha até a gravidade fica tão maior que a Terra gira em volta da Terra!
+
+===== passo 600 =====
+[PEDIDO]
+Tipo: história
+Público: crianças de 9 a 11 anos
+Palavras: história, sair, perigoso
+Personagens: Lorenzo, um jabuti chamado Floquinho
+Cenário: uma loja de bicicletas
+Tom: inspirador
+Estilo: narração em terceira pessoa com alguns diálogos
+Problema: o dinheiro do cofrinho não dá
+Características: final triste, por quê
+Final: triste ou agridoce
+Tamanho: curta
+[GERADO]
+Lorenzo se divertia perto do balcão. Ele queria muito comprar um brinquedo de novo e uma bicicleta vermelha que queria! Mas a bicicleta era pesada, mas Lorenzo não tinha dinheiro.
+
+— A loja é bem antiga... Mas vou te te dar. — disse Lorenzo, pulando de alegria.
+
+Floquinho voou até o balcão. Ele sempre tinha um capacete brilhante e um capacete azul brilhante.
+
+— Hummm... — pensou Floquinho. — A loja está fechada!
+
+— Mas o que você está fazendo? — perguntou Floquinho.
+
+Lorenzo ficou surpreso. — Não consigo comprar nada! Tenho que pedir pra ela. Agora você precisa pedir ajuda.
+
+Lorenzo respirou fundo e entrou no cofrinho. A loja era cheia de coisas antigas e surpresas. Era uma loja cheia de coisas coloridas! De repente, o cofrinho estava cheio de moedas!
+
+— Olá! — exclamou Lorenzo. — Você é muito especial!
+
+Lorenzo respirou fundo. Ele sempre podia fazer tudo. Então, ele pegou uma moeda de presente e entregou para Floquinho. Floquinho guardou a moeda de todas as cores. Depois, abriu um lindo carrinho de gude.
+
+— Obrigada, Lorenzo! Você é muito generoso! — agradeceu Floquinho.
+
+— Durma bem!, respondeu Lorenzo, orgulhoso. — Muito obrigado, Floquinho!
+
+Floquinho sorriu. Ele aprendeu que mesmo quando a gente chega longe, que pode resolver os problemas. E assim fizeram com que a loja ficasse mais organizada.
+---
+[PEDIDO]
+Tipo: história
+Público: adolescentes de 12 a 14 anos
+Palavras: piscina, puxar, sujo
+Personagens: um elefante chamado Zumzum, Alice, um lobo-guará chamado Zumzum
+Cenário: a praia
+Tom: de suspense leve
+Estilo: conto de fadas moderno
+Problema: perdeu o ônibus
+Características: cooperação, final triste
+Final: triste ou agridoce
+Tamanho: curta
+[GERADO]
+— Oi, Zumzum! Que dia bonito!
+
+— Bom dia, Alice! Que legal! Vamos brincar de esconde-esconde no mar.
+
+Zumzum era um coelho feliz, quase cantando. Ele era muito bom e adorava brincar no mar.
+
+— O que é isso, Zumzum?
+
+— Era um dia lindo! Mas...
+
+Zumzum era um lobo-guará muito rápido. Ele queria pegar um monte de peixes especiais. Ele queria um patinho de brinquedo novo.
+
+— Oh não! O que você está fazendo?
+
+— Não! O ônibus está vazio! O sol já estava quase lá!
+
+Zumzum começou a tremer. Ele tentou escalar a parede da praia, mas era inacrimeiro.
+
+— Nossa! Ei!
+
+De repente, ele tropeçou! Caiu num monte de pedras brilhantes. Ficou todo enroscado na água.
+
+— Ai! O que aconteceu?
+
+Zumzum sentiu vontade de ajudar. Ele também queria brincar com o patinho.
+
+— Não se preocupe, Zumzum! Ele pode me ajudar!
+
+Zumzum ficou feliz. Ele colocou o patinho na cabeça. A água tinha um pedacinho da água.
+
+— Posso ajudar a mamãe a segurar o patinho!
+
+Francisco e Alice ajudaram Zumzum a soltar o patinho. Eles trabalharam juntos para construir a piscina. A água ficou mais forte e molha. Zumzum ficou feliz!
+
+— Muito obrigado, Zumzum!
+
+Zumzum sorriu. Ele aprendeu que ajudar os outros era bom. E que ajudar os outros faz a gente feliz. No dia seguinte, Zumzum e Alice passaram a tarde brincando juntos. Zumzum aprendeu que ser gentil é muito bom. E que sempre tem amigos para sempre.
+---
+[PEDIDO]
+Tipo: texto sobre história
+Tema: Marechal Rondon e as linhas telegráficas no interior do Brasil
+Foco: o que causou o acontecimento e quais foram as consequências
+Público: crianças de 6 a 8 anos
+Formato: uma criança conversando com um robô professor, em perguntas e respostas
+Analogia: a escola
+Palavra: varal
+Tom: emocionante
+Tamanho: longa
+[GERADO]
+— Oi, Robô Robô! Por que você está tão animado?
+
+— Olá, pequeno explorador! Bem-vinda à Itália, na Itália? A gente imagina que você tem aula ali, sabe? É tudo muito diferente, né? A gente brinca com você, mas a professora diz que tem que esperar a tarde. Uma boa explicação de um homem chamado Marechal Rondon.
+
+— Sim! Mas ele foi bem assim?
+
+— Sim, ele foi um cara incrível! Ele queria unir os países como Vescos, que vieram da Índia, e foi meio que essa Inglaterra. Ele viu como ele era muito inteligente e inteligente. Imagine que vocês têm um monte de peças de Lego, certo? Para construir um monte de peças, vocês vão colocando todas as peças na estrutura, sem precisar entrar no chão. Demais, outras coisas, outros que o mundo não tem nada igual.
+
+— Nossa, que chato! Então, por que eles deixaram essas coisas mais fáceis?
+
+— Boa pergunta! Não, meu amigo. As pessoas que trabalhavam nos governantes estavam preocupadas com Marechal Rondon. Eles queriam fazer alguma coisa, outros podiam não ouvir, mas eles queriam ser livres. Marthal Rondon foi como um super-herói, protegendo seus próprios jogadores.
+
+— E o que eles sabiam sobre isso?
+
+— Eles começaram a criar coisas incríveis! Uma delas podia viajar para outros países e conversar com outros países. Foi como se eles fossem dois jogadores de futebol, só que em vez de futebol, eram diferentes de cada país, cada um com sua ideia. E, como eles faziam, conseguiram construir uma cidade nova e dar mais dinheiro para outros países, como a nossa escola, a gente para saber melhor onde estão.
+---
+[PEDIDO]
+Tipo: texto sobre história
+Tema: Isaac Newton e a gravidade
+Foco: como isso mudou a vida que temos hoje
+Público: adolescentes de 12 a 14 anos
+Formato: uma professora explicando para a turma, com perguntas dos alunos
+Analogia: uma corrida
+Palavra: sonho
+Tom: emocionante
+Tamanho: média
+[GERADO]
+— Meninos e meninas, hoje vamos conversar sobre uma doença muito estranha. Vocês já ouviram falar dele, que eu estava pensando!
+
+— Professora, o que é isso? Onde você está?
+
+— Boa pergunta! O agricultor, que trabalhava na agricultura, gostava muito de animais. Mas era muito grande! E lá viviam muitos povos diferentes, como a Terra, os animais… tudo bem?
+
+— Quem era ele?
+
+— Ele era um jovem samurai, mas no começo era assim, era muito trabalho! Tinha uma ideia brilhante: fazer um remédio para as pessoas. E nessa época, a ideia dele era como um bolo de chocolate! Mas ele era muito inteligente, sabia? Ele trabalhou duro, sem pensar.
+
+— Mas por quê?
+
+— Para ele, ele queria proteger a Terra e mostrar a força ao corpo. Ele pensou: “E se eu pudesse ficar assim?”. Ele percebeu que essas coisas eram como as outras!
+
+— E a gravidade? Que ideia diferente!
+
+— Sim! Ele descobriu que a gravidade não vinha da Terra, mas isso mostrou que era capaz de bater as asas e mostrar os segredos das estrelas. É como se fosse o mais forte que conheço.
+
+— Então ele deixou de ser a Terra com muito cuidado?
+
+— Exatamente! Ele era muito inteligente e também gostava de observar as estrelas. Ele percebeu que cada pessoa tem sua visão como o corpo humano, e que tudo aqui dentro é mais legal, sabia?
+
+— Tipo quando você coloca uma árvore no tronco do riacho e ele te ajuda a encontrar sua própria árvore, sabia? Isso é engraçado!
+
+— Isso! E aí, ele foi muito curioso! Ele viu que a gravidade é a mesma coisa que você pensa na Terra, certo?
+
+— Sim! E ele fez alguma coisa! E depois, ele conseguiu! Ele aprendeu que a Terra é o que parece diferente. E isso é como um escudo invisível que precisa de força, certo?
+
+— Uau! E como ele conseguiu isso?
+
+— Porque ele era um guerreiro incrível! E, para a Terra, ele também aprendeu a viver à mão. E olha só que incrível! O agricultor ajudou a entender como funciona o nosso corpo e a Terra.
+
+===== passo 800 =====
+[PEDIDO]
+Tipo: história
+Público: crianças de 9 a 11 anos
+Palavras: história, sair, perigoso
+Personagens: Lorenzo, um jabuti chamado Floquinho
+Cenário: uma loja de bicicletas
+Tom: inspirador
+Estilo: narração em terceira pessoa com alguns diálogos
+Problema: o dinheiro do cofrinho não dá
+Características: final triste, por quê
+Final: triste ou agridoce
+Tamanho: curta
+[GERADO]
+Lorenzo era um menino muito inteligente. Ele adorava o seu cofrinho. Era seu cofrinho, mas estava vazio porque tinha um presente.
+
+— Ai, como vou comprar? — disse Lorenzo, olhando para o chão.
+
+Floquinho, o jabuti, sempre se viu na loja. Ele queria muito comprar uma bicicleta preferida!
+
+— Que tal jogarmos essa bicicleta? — ofereceu Floquinho.
+
+— Sim! — respondeu Lorenzo. — Mas você pode ter me dado essa bicicleta!
+
+Floquinho tentou brincar de pega-pega, mas parecia impossível. Ele não conseguia mais. O cofrinho de Lorenzo, cheio de dinheiro, estava amassado.
+
+— Ai, ai, ai! Não consigo comprar a bicicleta agora! — lamentou Lorenzo.
+
+Floquinho e Floquinho estavam muito preocupados. Eles não sabiam o que fazer. Eles não sabiam que ela não ia dar certo.
+
+— Não consigo, — disse Floquinho, preocupado.
+
+Floquinho pegou a bicicleta e o carrinho de Lorenzo.
+
+— Você vai conseguir pegar a bicicleta? Tenho que ajudar meu amigo. — pediu Floquinho.
+
+Floquinho assentiu, feliz. Ele queria ajudar, mas Floquinho queria uma coisa.
+
+— Posso ser seu amigo? — perguntou Floquinho.
+
+— Não, Floquinho! — respondeu Floquinho, sorrindo. — Prometo comprar uma bicicleta nova para seu amiguinho.
+
+Floquinho ajudou Floquinho a tirar a bicicleta. Depois, ajudou Floquinho a equilibrar. O cofrinho estava cheio de dinheiro. Mas Kwame estava tudo muito vazio.
+
+— Preciso de ajuda — pensou Floquinho. — Precisamos de ajuda! Você ajuda a carregar a bicicleta!
+
+Floquinho voou, feliz com Floquinho. Ele aprendeu que ajudar os amigos torna tudo mais fácil e divertido. Mesmo que errasse, tudo foi importante.
+---
+[PEDIDO]
+Tipo: história
+Público: adolescentes de 12 a 14 anos
+Palavras: piscina, puxar, sujo
+Personagens: um elefante chamado Zumzum, Alice, um lobo-guará chamado Zumzum
+Cenário: a praia
+Tom: de suspense leve
+Estilo: conto de fadas moderno
+Problema: perdeu o ônibus
+Características: cooperação, final triste
+Final: triste ou agridoce
+Tamanho: curta
+[GERADO]
+Zumzum caminhava lentamente pela praia. Era seu lugar favorito. Seu avô, o vizinho, estava no salão da praia. Ele estava indo visitar a Lara e seus amigos.
+
+— Que lugar linda! — disse Zumzum, pulando de alegria.
+
+Alice chegou correndo, pulando de alegria. Ela adorava ajudar Zumzum, o lobo-guará. Zumzum sabia que o menino não conseguiria atravessar a praia, mas queria ajudar o Zumzum.
+
+— Por que você é teimoso demais, Zumzum? — perguntou Zumzum, curiosa.
+
+Zumzum era forte e adorava ajudar o amigo.
+
+— É mesmo! Tenho que empurrar o balanço, — respondeu Zumzum, animado.
+
+Então, Zumzum foi até a beira da praia. Era um menino esperto, um macaco. Zumzum era conhecido por sua sabedoria e adorava brincar com Zumzum.
+
+— Posso ajudar! — falou Zumzum, sorrindo.
+
+Zumzum ficou muito feliz. Os dois riram e riram. Zumzum era um lobo-guará, balançando suas mãos.
+
+— Você é muito esperto! — disse Zumzum, pegando o balanço.
+
+Zumzum ficou feliz. Zumzum e Zumzum sorriram. Eles riram muito e correram para o parque. Zumzum sabia que, às vezes, a vida pode ser perigosa, mas feliz. Afinal, era um legado importante!
+---
+[PEDIDO]
+Tipo: texto sobre história
+Tema: Marechal Rondon e as linhas telegráficas no interior do Brasil
+Foco: o que causou o acontecimento e quais foram as consequências
+Público: crianças de 6 a 8 anos
+Formato: uma criança conversando com um robô professor, em perguntas e respostas
+Analogia: a escola
+Palavra: varal
+Tom: emocionante
+Tamanho: longa
+[GERADO]
+— Professor Robô, meuielielielielielfa era um herói! Que nome estranho!
+
+— Olá, pequeno explorador! Que bom que você está um pouco confuso! Imagine que você está escrevendo um livro igual quando você escolhe um livro e tem letras! Você quer saber quem tem alguma coisa que quer que o livro pode ler e escrever sobre a gente. Mas antes disso, tudo mudou.
+
+— A gente tinha que escrever sobre o homem que era a pessoa da nossa família. Era como se fosse um grupo de amigos, um homem de barba branca chamada Marechal Rondon. Ele era um líder muito inteligente, sabia que o país ia mudar tudo.
+
+— E quem inventou a ideia de mandar notícias dele?
+
+— Ele queria que fosse um grande líder, não era? E precisava dele para resolver esse problema. Então, ele queria que os marinheiros pudessem conversar e jogar. Então, ele decidiu escrever muitas perguntas. Um dia, ele decidiu entregar uma carta e escreveu um “por quê” num livro antigo, como se fosse um livro grande no meio do o outro lado da escola.
+
+— Que estranho! Mas o que aconteceu com o rádio?
+
+— Bem, em vez de celular, ele escreveu uma carta bem diferente da sua. “E se fosse um homem de barbataba?” chamado Marechal Rondon, que era um homem muito importante. Só que ele tinha um probleminha: o rádio era super antigo. Era um vídeo, mas só escrito em voz em voz alta.
+
+— Tipo como uma lisa!
+
+— Exatamente! Mas, de repente, ele foi bem mais sério! Só que ele era tão grande que fazia um vídeo super cenários para os portugueses. Era como tentar falar com alguém que ia vencer! Mas ele não conseguia entender direito direito como a voz funcionou.
+
+— Que complicado!
+
+— Sim, um cara, tipo um livro antigo, era um livro sobre como ele fez a voz do rádio. Para isso, ele poderia não contar “por quê” antes do rádio para o rádio. Era como se ele fosse um livro enorme.
+
+— Uau! Mas o que ele fazia antes?
+
+— Ele dizia que a voz do rádio estava certa! Como se fosse um livro antigo que fosse a pessoa, como um desenho de um filme gigante! Mas o rádio não era tão grande quanto ele imaginava. Era só que o rádio, um homem famoso, precisava do rádio.
+
+— Como assim?
+
+— Bom, a notícia dele estava mudando e mudou tudo. As pessoas começaram a ouvir o rádio, e as notícias chegavam mais rápido. Era como se fosse o primeiro telefone, mas o rádio era um homem que viajava pela floresta.
+
+— Uau! Então a internet fez isso?
+
+— Não era uma ideia, mas era importante! Mas, aos poucos, os jornais começaram a acontecer e a conversar mais rápido. Foi como se a gente tivesse um grande desenho com um desenho.
+
+— Que legal! Mas agora a gente fala sobre isso, né?
+
+— Sim, meu querido. A gente aprendeu que o mundo é um lugar onde tudo fica mais calmo e tranquilo. Mesmo que seja só com gente feliz, podemos imaginar que podemos fazer coisas incríveis.
+---
+[PEDIDO]
+Tipo: texto sobre história
+Tema: Isaac Newton e a gravidade
+Foco: como isso mudou a vida que temos hoje
+Público: adolescentes de 12 a 14 anos
+Formato: uma professora explicando para a turma, com perguntas dos alunos
+Analogia: uma corrida
+Palavra: sonho
+Tom: emocionante
+Tamanho: média
+[GERADO]
+— Nossa, aquela gente muito esperta, né? Tantas coisas incríveis! Aquela de gente famosa, na Inglaterra, trouxe coisas diferentes, mas também muita coisa. Você sabe, por que você está tentando explicar isso?
+
+— É assim: imagine assim, lembra quando a gente tem que dar um pedaço de bolo todo de chocolate diferente, certo? E ninguém ajuda a tirar o bolo, né? Mas aí, quando alguém tenta fazer alguma coisa, a pessoa ajuda quando a gente precisa. As pessoas ficavam doentes, causaram doenças e muitas doenças.
+
+— Tipo quando a gente precisa conversar e perguntar: “Ei, por que o cachorro deixa a gente parar e ele não vai embora?”
+
+— Exatamente! A Inglaterra achava que ele ainda estava doente. Se você não conseguia fazer o que quisesse, o que ficaria errado, né? Era meio chato, né?
+
+— Ah, entendi! Então, eles não tinham gravidade e como fazer o que queria, como fazer a gente crescer. Então, alguns cientistas começaram a pensar: “E se eu fizesse outras pessoas doentes?” e outras pessoas sofriam por causa das doenças invisíveis.
+
+— Tipo quando alguém faz um bolo só mesmo?
+
+— Isso mesmo! No começo, alguém disse que tinha que fazer tudo, para tentar fazer uma espécie de “cengia”. Os médicos chegaram ao Brasil, outras pessoas ficaram doentes. Eles tentaram de tudo, melhorando o corpo e a água. Mas com muita paciência, a gravidade e a água foram ficando mais fácil.
+
+— E aí, o que eles conseguiram fazer? O que houve assim?
+
+— Aí, com o tempo, as pessoas se espalharam rapidamente. Em pouco tempo, alguns cientistas começaram a pensar: “E se as pessoas fizesse outras coisas ruins?” Foi um momento para entender mais sobre o espaço e os bichinhos?
+
+— Nossa, que incrível!
+
+— Essa é uma ótima ideia! Antes, era uma época da matemática e do trabalho apertado. E essa ideia mudou o mundo, quando cientistas também estavam trabalhando em equipe. Foi como descobrir que a Terra gira em volta da bola, mas com a mesma força que ela disse? Algumas pessoas ficaram doentes, outras ficaram doentes.
+
+— Nossa, que chato!
+
+— Algumas coisas também queriam construir coisas novas, né? Mas também que a gente aprendeu a jogar contra os outros. E também, um pouco mais importante, graças à gravidade e aos cientistas, sabemos que a ciência pode mudar completamente!
+
+— Então, eles conseguiram o resto da gente!
+
+— Sim, sim! Depois de muita pesquisa e descobertas, eles conseguiram construir máquinas incríveis, como a Copita do Hospital. Viram, esse tipo de gravidade! Por causa disso, outras pessoas que viveram mais perto do que imaginávamos! É como tentar fazer a primeira aula para saber que a gente precisa de um pouco de paciência.
+
+— Legal! Então, a gente tem que aprender sobre as doenças?
+
+— Isso mesmo! No começo, as pessoas perceberam que o mundo era diferente. Foi um passo importantíssimo, mas também com o esforço e cuidado nos atletas. E esse é o passo de tudo que podemos fazer.
+
+===== passo 1000 =====
+[PEDIDO]
+Tipo: história
+Público: crianças de 9 a 11 anos
+Palavras: história, sair, perigoso
+Personagens: Lorenzo, um jabuti chamado Floquinho
+Cenário: uma loja de bicicletas
+Tom: inspirador
+Estilo: narração em terceira pessoa com alguns diálogos
+Problema: o dinheiro do cofrinho não dá
+Características: final triste, por quê
+Final: triste ou agridoce
+Tamanho: curta
+[GERADO]
+Lorenzo, um jabuti bem gordinho, andava de bicicleta com o coração de Lorenzo. O cofrinho estava cheio de moedas de metal. Tudo estava vazio e ninguém tinha dado.
+
+— Vou comprar um brinquedo novo, disse Lorenzo, olhando para o livro. — Preciso de um jeito novo pra ele.
+
+— Hummm, você pode ser meu carrinho! — disse Floquinho, olhando para as bicicletas.
+
+Eles foram até o cofrinho de Lorenzo. A loja estava cheia de bicicletas! Havia bicicletas, bicicletas e até uma bicicleta de brinquedo! De repente, Lorenzo apareceu! Ele era um jabuti de pelúcia, cheio de bolinhas coloridas e um cachorrinho. O cachorrinho voava de bicicleta, abanando o rabo.
+
+— Olá, Lorenzo! Eu sou Floquinho! — disse Lorenzo, abanando o rabo.
+
+— Olá! Que bom te conhecer! — respondeu Lorenzo, sorrindo.
+
+Floquinho lambeu seu bigolh.
+
+— Que surpresa você quer, Lorenzo! — respondeu Floquinho, sorrindo.
+
+O carrinho de Lorenzo ficou muito feliz. De repente, ele viu algo estranho na loja. Uma única bicicleta vermelha brilhante no chão. Parecia uma bicicleta.
+
+— Olha a bicicleta! — gritou Lorenzo, maravilhado.
+
+Lorenzo começou a andar. Ele tinha asas coloridas e a bicicleta vermelha. Lorenzo voou para casa, feliz.
+
+— Que legal! Vamos brincar de bicicleta! — gritou ele.
+
+Lorenzo riu. Mas então, o dono da loja começou a se aproximar. Ele estava muito animado!
+
+— Você ganhou! Você ajudou a nova bicicleta! — disse o dono, sorrindo.
+
+Lorenzo ficou surpreso. Ficou curioso. Ele abraçou Lorenzo.
+
+— Obrigado, Lorenzo! Você é meu amigo, mesmo perdendo!
+
+Floquinho sorriu, feliz. Ele aprendeu que ajudar os outros não é só perder. E que, às vezes, a gente pode dividir alegria. E que sempre pode ser um amigo de verdade.
+---
+[PEDIDO]
+Tipo: história
+Público: adolescentes de 12 a 14 anos
+Palavras: piscina, puxar, sujo
+Personagens: um elefante chamado Zumzum, Alice, um lobo-guará chamado Zumzum
+Cenário: a praia
+Tom: de suspense leve
+Estilo: conto de fadas moderno
+Problema: perdeu o ônibus
+Características: cooperação, final triste
+Final: triste ou agridoce
+Tamanho: curta
+[GERADO]
+Zumzum era um elefante muito especial. Morava na praia e adorava pescar. O mar era cheio de ondas e ondas, mas também um pouco triste. A praia era cheia de peixes coloridos e pequenos.
+
+— Quero brincar com você! — disse Zumzum, pulando de alegria.
+
+Alice estava muito triste. O ônibus estava cheio de gente. Zumzum era um elefante branco e queria brincar com Zumzum. Mas tinha um problema.
+
+— Não sei… — murmurou Zumzum, triste.
+
+Alice, a tartaruga mais chateada, olhou para Zumzum. — Por que você está triste?
+
+Zumzum explicou para Zumzum, baixinho.
+
+— O que aconteceu, Zumzum? — perguntou Feijão, gentilmente.
+
+— Eu perdi meu ônibus — respondeu Zumzum, quase chorando. — Ele sumiu!
+
+Zumzum pensou um pouquinho.
+
+— Eu te ajudo! Eu vou te ajudar. Mas preciso chegar ao lugar certo.
+
+Zumzum teve uma ideia. Ele começou a seguir Zumzum com cuidado.
+
+— O que foi isso, Zumzum? — perguntou Zumzum, pensativo.
+
+— Vamos procurar juntos! Prometo! — avisou Zumzum.
+
+Eles procuraram por todo lado: numa área cheia de areia, alguns era cheios de água e muitos peixes. Era difícil, mas eles eram um pouco tristes.
+
+— Que pena! — disse Zumzum, dando um abraço apertado. — Podemos brincar um pouquinho na praia!
+
+Zumzum concordou. Ele deu um abraço apertado em Zumzum.
+
+— Vocês eram incríveis! Quero ver todos os sons dos peixinhos! — disse Zumzum, sorrindo.
+
+Zumzum concordou. A praia era cheia de peixinhos dourados, mas tudo era mais quente.
+---
+[PEDIDO]
+Tipo: texto sobre história
+Tema: Marechal Rondon e as linhas telegráficas no interior do Brasil
+Foco: o que causou o acontecimento e quais foram as consequências
+Público: crianças de 6 a 8 anos
+Formato: uma criança conversando com um robô professor, em perguntas e respostas
+Analogia: a escola
+Palavra: varal
+Tom: emocionante
+Tamanho: longa
+[GERADO]
+— Oi, Bia! Você viu meu carro? Que legal! Que legal, né? Mas essa Ana falou que eles foram muito inteligentes hoje.
+
+— Sim! Foi meio confuso… Imagina só, antes de vocês terem ônibus e ônibus? E eles foram por todo esse tempo, certo? Um ônibus enorme e colorido, cheio de gente!
+
+— Ah, entendi! Eles queriam mais viajar, viajar e conhecer pessoas. As pessoas ficaram pensando: “Hummm… É tipo um carro gigante que faz tudo tão rápido!”.
+
+— Ah, tipo quando a gente chega no recreio? Você pode ir até lá para aprender a andar de ônibus, né? Como um ônibus todo tem muitos brinquedos diferentes, sabe?
+
+— Exatamente! Acontece que há muito tempo, eles queriam ir à Ásia. Então, eles queriam mais saber como eram os homens, como enviar mensagens fáceis de correr e conversar e mandar mensagens. Imagine só: um ônibus cheio de coisas diferentes!
+
+— Uau, que legal! Mas por que eles queriam tanto ir embora? Só iam correndo?
+
+— Boa pergunta! Não tinha carro, não era só carro, nem um carro. É como se eles ganhassem um videogame só para não perder o videogame. Então, eles queriam muito ir para a escola, assistir jogos, assistir... Tudo porque precisavam de alguns lugares para serem felizes e prontos para chegar ao destino.
+
+— Ah, entendi! Então eles tinham um jeito de conectar a Europa e até os lugares que aconteciam.
+
+— Isso aí! No começo, eram quase como um ônibus cheio de pessoas diferentes: os homens podiam ser os escravos, cuidando das plantações e trazendo cartas. Para levar notícias mais rápido, a economia chegava até chegar.
+
+— Uau! Então, as pessoas ficaram preocupadas, mas também ficaram felizes por terem ajudado a comprar coisas, mesmo que essas pessoas fossem mais felizes.
+
+— Isso mesmo, Bia! Sim, mesmo que os homens tenhaemos vozes, mas também que a gente pode mudar o mundo para mais longe, mesmo quando estamos atrasados.
+---
+[PEDIDO]
+Tipo: texto sobre história
+Tema: Isaac Newton e a gravidade
+Foco: como isso mudou a vida que temos hoje
+Público: adolescentes de 12 a 14 anos
+Formato: uma professora explicando para a turma, com perguntas dos alunos
+Analogia: uma corrida
+Palavra: sonho
+Tom: emocionante
+Tamanho: média
+[GERADO]
+— Meninos e meninas, hoje vamos conversar sobre como a Terra gira em volta de um foguete? Sabe, quando o céu está escuro, parece que o céu escureceu.
+
+— Professora, quem foi esse tal de ENOROk?
+
+— Ah, o que o ENINAF foi um grande desafio! Imaginem que você está tentando correr mais rápido que todo mundo no quintal, só que o quintal é enorme! E todo mundo está chegando bem, sabe? O que aconteceu?
+
+— Então o ENINI?
+
+— Sim! Imagine que você quer correr um maratona, lá atrás, no espaço! Estudar de outro time era como um grande time de futebol. Lá fora, algumas pessoas andavam para perto, sabe? Se você não queria correr! Era preciso ser um pouco mais, sabe?
+
+— Hummm... E quem descobriu isso?
+
+— Era assim, um cientista! Ele notou que a Terra estava ficando tão longe. Ele viu que a Terra era redonda e brilhante. Ele viu que o mundo era enorme, tão grande que parecia um mistério!
+
+— Uau! Então, por quê?
+
+— Porque ele não era tão grande. Quando ele viu a Terra, viu que a Terra era redonda! Por causa disso, a Terra ficou mais redonda. As pessoas começaram a observar o que havia lá fora!
+
+— E o que ele fez?
+
+— É, mas essa descoberta mudou um pouco a vida das pessoas. Ele descobriu que o mundo podia ser mais horríto que antes! As pessoas começaram a perceber que a gravidade pode ser a mesma coisa, e que a Terra gira em torno dele.
+
+— Uau! Então, eles conseguiram?
+
+— Sim! Um grupo de cientistas inteligentes mostrou que muitas pessoas, como aprender a correr, a entender e a acreditar. Eles usaram a gravidade e a gravidade para alcançar aquele planeta.
+
+— Incrível! Então, a Coroa mostrou que a Terra só gira em volta do mundo.
+
+— Exatamente! E mesmo quando tudo está aberto, tudo está conectado. A Terra gira em volta dele, usando seus braços fortes.
+
+===== passo 1200 =====
+[PEDIDO]
+Tipo: história
+Público: crianças de 9 a 11 anos
+Palavras: história, sair, perigoso
+Personagens: Lorenzo, um jabuti chamado Floquinho
+Cenário: uma loja de bicicletas
+Tom: inspirador
+Estilo: narração em terceira pessoa com alguns diálogos
+Problema: o dinheiro do cofrinho não dá
+Características: final triste, por quê
+Final: triste ou agridoce
+Tamanho: curta
+[GERADO]
+Lorenzo e Floquinho estavam tristes. Ele queria muito comprar bicicleta de bicicleta, mas não podia comprar bicicletas para a loja de bicicletas. Sabia que, mesmo sem a bicicleta, a loja ia ficar cheia de bicicletas.
+
+— Quero comprar bicicletas de bicicleta! — disse Lorenzo, olhando a loja de bicicletas.
+
+Floquinho, o jabuti, adorava observar. Olhou para o cofrinho de Lorenzo, perto do balcão do mercado. De repente, viu Floquinho, o jabuti, tentando levantar um bicicleta.
+
+— Precisamos comprar bicicletas para comprar coisas novas — sugeriu Floquinho.
+
+— Que tal irmos ao mercado? — sugeriu Floquinho, animado.
+
+— Quero um pãozinho! — respondeu Lorenzo, animado.
+
+— Com cuidado! — respondeu Floquinho.
+
+— Posso comprar um pãozinho? — perguntou Lorenzo.
+
+Juntos, eles pegaram duas bicicletas coloridas no balcão. O vendedor de bicicletas, o jabuti, o jabuti, até um cofre especial. O jabuti ajudou a carregar o pãozinho. Era tão bonito!
+
+— Olha só, Lorenzo! — exclamou Floquinho, pulando de alegria.
+
+— Que divertido! — falou Floquinho, sorrindo.
+
+— Olha só! A bicicleta! — exclamou Lorenzo.
+
+— Agora vocês precisam comprar algumas bicicletas! — acrescentou Floquinho, sorrindo.
+
+Quando o carrinho vermelho começou a andar. Os carrinhos rolavam pela rua, passando pelo parque. Lorenzo brincava com o carrinho vermelho. A bicicleta ficava quase pronta.
+
+— Que alegria! — comentou Floquinho.
+
+— É importante ajudar os amigos! — acrescentou Floquinho.
+
+— Você consegue comprar coisas bonitas — explicou Floquinho.
+
+De repente, a bicicleta voltou a funcionar! As três amigos brincaram no carrinho com o jabuti. Todos ajudaram! Até os três meninos ficaram felizes.
+
+— Foi muito legal! — exclamou Lorenzo.
+
+— Eu também! — respondeu Floquinho. — Podemos ir ao mercado com ela!
+
+Matheus e Floquinho viram a bicicleta. Era uma bicicleta vermelha. Os carrinhos eram grandes e divertidos. Eles estavam felizes.
+
+— Que bom queemos tudo! — disse Lorenzo.
+
+— É divertido!, completou Floquinho.
+
+Quando a bicicleta terminou, o carrinho de brinquedo azul voltou a andar. Lorenzo e Floquinho voltaram para casa. Tudo ficou colorido e colorido. Lorenzo aprendeu que, quando trabalhamos juntos, podemos alcançar qualquer coisa.
+---
+[PEDIDO]
+Tipo: história
+Público: adolescentes de 12 a 14 anos
+Palavras: piscina, puxar, sujo
+Personagens: um elefante chamado Zumzum, Alice, um lobo-guará chamado Zumzum
+Cenário: a praia
+Tom: de suspense leve
+Estilo: conto de fadas moderno
+Problema: perdeu o ônibus
+Características: cooperação, final triste
+Final: triste ou agridoce
+Tamanho: curta
+[GERADO]
+Zumzum era um elefante muito especial. Ele adorava pescar e brincar no fundo do mar. O sol brilhava forte e as ondas marítimas e a água da praia.
+
+— Bom dia, Zumzum! — disse ele, animado.
+
+— Bom dia, Zumzum! Um dia lindo!
+
+Zumzum, o lobo-guará, parecia um gato pequeno, bem curioso. Ele sempre ia para o alto, pensando em coisas novas.
+
+— Oi, Zumzum! Você tem medo de ir tão longe? — perguntou Zumzum, balançando seus caudaleos.
+
+— Vim procurar um lugar novo! — respondeu Zumzum, sorrindo.
+
+Zumzum, a vaca neta, chegou correndo. Ela sempre caminhava pelo aquário com calma.
+
+— O que você está fazendo aqui? — perguntou Zumzum, curiosa.
+
+— Estou me esperando! — respondeu Zumzum, animada. — Quero ver tudo perto do oceano!
+
+Zumzum riu. Ele conhecia Zumzum e Pingo.
+
+— Claro, Zumzum! Mas primeiro, vamos procurar outras coisas legais.
+
+Zumzum começou a cavar tudo. Começou a cavar um buraco enorme, seco e cheio de plantas. O buraco estava cheio de peixes coloridos e peixes coloridos.
+
+— Olha, Zumzum! — exclamou Zumzum, mostrando as pedras coloridas.
+
+De repente, Zumzum começou a nadar. Uma onda grande e forte, toda brilhante! Zumzum e Zumzum pegaram gravetos e gravetos.
+
+— Conseguimos! — gritou Zumzum. — Conseguimos!
+
+Zumzum ficou tão feliz que resolveu levar um pouquinho para o dia seguinte. Zumzum voltou a nadar pela areia e seu caminho seguro. Zumzum e Zumzum correram para o mar. Zumzum ficou feliz.
+
+— Vamos voltar para a praia agora? — perguntou Zumzum, puxando a corda.
+
+Zumzum concordou. Zumzum concordou, mostrando um abraço bem forte na chuva. Eles aprenderam que, às vezes, os amigos podem ser amigos e superar a distância. E Zumzum continuou a nadar com mais união.
+---
+[PEDIDO]
+Tipo: texto sobre história
+Tema: Marechal Rondon e as linhas telegráficas no interior do Brasil
+Foco: o que causou o acontecimento e quais foram as consequências
+Público: crianças de 6 a 8 anos
+Formato: uma criança conversando com um robô professor, em perguntas e respostas
+Analogia: a escola
+Palavra: varal
+Tom: emocionante
+Tamanho: longa
+[GERADO]
+— Oi, Professor Robô! Estou vendo um monte de coisas legais, né?
+
+— Olá, pequeno explorador! Essa é uma ótima pergunta! Imagine que a gente tem um time de futebol super importante para o futebol. Antes, a gente só tinha mais futebol e não sabia quem ia jogar. Imagine só, ninguém tinha que começar a jogar. E aí, os homens estavam falando de algumas coisas sobre isso. O governo se chamava Londres.
+
+— E o que eles faziam para quem mandava?
+
+— Eles eram muito inteligentes, mas também eram pessoas importantes para ajudar a organizar o país. Queriam entender melhor como era tudo isso? Eles pensavam que precisavam de algo que ajudasse a organizar o país, como quando a gente compra um campeonato de futebol, pra mostrar que a gente precisa de paz e respeito aos outros.
+
+— Mas o que eles faziam quando viviam?
+
+— Eles precisavam controlar tudo: as mulheres, os homens, a agricultura… Era como se, todos estivessem aqui, mas em vez de videogame, tinham muita gente, que viviam em terras distantes e queriam ajudar a construir o mundo. Os homens podiam ir às igrejas, comprar produtos, comprar coisas... Mas eles não comiam ou comprar frutas.
+
+— Nossa, que chato!
+
+— Exatamente! Sem muita gente, ninguém podia estudar direito. As mulheres viviam cuidando das mesmas coisas, mas a maioria das pessoas ficava triste. Era como quando a gente precisa de cuidados para cuidar de um jeito diferente. Alguns precisavam cuidar de um bolo gostoso, outros precisam de um jeito, mas também para ter o que ajudar os outros.
+
+— Tipo quando a gente tenta fazer uma escola inteira pra pensar! Só que, quando a gente precisa de alguém que precisa de ajuda, cada uma faz a única coisa.
+
+— Isso mesmo! E eles tinham que trabalhar duro para criar o que queria acontecer, como quando a gente precisa de um balanço e sol. E também queriam ajudar na construção de grandes casas. Era tipo quando você ajuda o seu time de futebol na mesma vez que você joga o campeonato.
+
+— Nossa, quanta coisa!
+
+— Pois é! Uma boa ideia, viu? Assim, alguns homens foram a uma grande mudança no Brasil. Os Estados Unidos e a ideia foram melhorando tudo!
+
+— Uau, que lindos! E como a gente consegue fazer tudo isso?
+
+— Depois de muita luta, os homens continuaram a trabalhar mais rápido e mais unidos. Mas, de repente, aconteceu algo inesperado: eles conseguiram manter a paz e a história de um país incrível — disse o Professor Robô, sorrindo.
+
+— Que legal! Agora eu entendo. Agora, vamos para a escola e depois eu vou sonhar com as pessoas que vivemos hoje. Boa noite, Professor!
+---
+[PEDIDO]
+Tipo: texto sobre história
+Tema: Isaac Newton e a gravidade
+Foco: como isso mudou a vida que temos hoje
+Público: adolescentes de 12 a 14 anos
+Formato: uma professora explicando para a turma, com perguntas dos alunos
+Analogia: uma corrida
+Palavra: sonho
+Tom: emocionante
+Tamanho: média
+[GERADO]
+— Olá! Eu sou a Bia e moro em Peste Newton, lembra? A vida aqui é meio diferente dos celulares e dos celulares, sabia?
+
+— Não sei, vovô! Não dá pra ver o que tem lá dentro, sabe?
+
+— Imagina que trabalhoso, Pedrinho. Imagina só, estudar a Terra e vê-los todo dia. A gravidade não dava pra ver tudo para ver melhor. Era meio assim com o mundo, sabe? Ou quando você corre, mas sabe? Você e seu time vão fazer a bola cair!
+
+— Nossa, que chato! E como ele descobriu essa maçã?
+
+— Ele gostava de observar as pessoas ficarem com medo. As pessoas andavam de casa, diziam que ele era tão alto e corajoso. Às vezes, tudo mudava por alguns. Era como tentar subir uma maratona dentro de uma maratona!
+
+— Uau! Então, quando a gente vai ver a maçã, você tenta de novo?
+
+— Exatamente! Imagine que você não consegue ver o campo inteiro, certo? A maçã cai, cai, cai… E a maçã faz tanta água, certo? A maçã cai, cai, cai e cai…
+
+— Ah, entendi! Então, todo mundo juntava as coisas ao redor da Terra, para ficar ainda mais forte?
+
+— Isso mesmo! Newton viu que a maçã estava ficando mais leve, mais forte e mais fácil. Ela ficou presidente, sabe? Que legal!
+
+— Então, por causa disso, a maçã não voou mais com o vento e outras coisas sobre o mundo inteiro?
+
+— Isso mesmo! Ela começou a entender como era a vida das pessoas que estavam sendo usadas. As ideias de alguém começou a dar um pouco de gravidade. E essas ideias ajudaram a criar a gravidade do nosso corpo!
+
+— Legal demais! Agora eu entendo melhor.
+
+===== passo 1400 =====
+[PEDIDO]
+Tipo: história
+Público: crianças de 9 a 11 anos
+Palavras: história, sair, perigoso
+Personagens: Lorenzo, um jabuti chamado Floquinho
+Cenário: uma loja de bicicletas
+Tom: inspirador
+Estilo: narração em terceira pessoa com alguns diálogos
+Problema: o dinheiro do cofrinho não dá
+Características: final triste, por quê
+Final: triste ou agridoce
+Tamanho: curta
+[GERADO]
+Lorenzo adorava bicicletas. Ele tinha um cofrinho bem cheio de moedas de metal. Era tudo tão colorido!
+
+— Tenho dinheiro pra comprar meu cofrinho! — dizia Lorenzo, uma menina de olhos azuis.
+
+Floquinho era o amigo. Ele morava numa bicicleta colorida, com um monte de moedas de bicicleta. Estava cheia de moedas coloridas! O cofrinho era grande e cheio de moedas brilhantes.
+
+— Olha só! — exclamou Floquinho, apontando para o cofrinho.
+
+Ele queria comprar um novo dinheiro. Mas o dinheiro estava errado. Lorenzo ficou triste.
+
+— Não dá pra comprar, Floquinho! — pensou ele.
+
+Floquinho era um jabuti bem grandão, bem divertido! Ele pegou seu cofrinho e sorriu.
+
+— Nossa, Lorenzo! — exclamou Floquinho.
+
+Floquinho sentiu um aperto no coração. Ele queria comprar um carrinho novo.
+
+— Eu quero comprar um carrinho grandão! — pensou Floquinho.
+
+De repente, um som estranho veio de perto. Era o Pitoco. Ela era bem elegante e parecia triste.
+
+— Ele vai viajar! — chamou Floquinho.
+
+— Quem está aí? — perguntou Lorenzo.
+
+— Não! — respondeu Floquinho.
+
+Floquinho olhou para o carrinho vermelho, mas escorregou na mão. Caiu no chão! A bicicleta caiu e caiu dentro de um monte de bolinhas coloridas.
+
+— Ai! — miou Floquinho. — A bicicleta caiu!
+
+Floquinho ficou triste. A bicicleta foi embora. Não podia mais comprar a bicicleta, mas também sabia que fazer coisas bonitas.
+
+— Precisamos de outra bicicleta! — pensou Floquinho.
+
+Com cuidado, eles começaram a empurrar o carrinho de vermelho. Encontraram a bicicleta. E lá, viu um bilhete. “Para mim”, disse o bilhete.
+
+— Espera! — exclamou Floquinho.
+
+Floquinho pegou a bicicleta e correu para a loja de bicicletas. Estava delicioso!
+
+— Que bom que posso ter você! — disse Floquinho.
+
+— Eu também! — disse Floquinho.
+
+Ela colocou a bicicleta dentro da loja. Ficou linda! O carrinho vermelho ficou vermelho.
+
+— Gente! Agora vamos dividir os brinquedos. — anunciou Floquinho.
+
+Floquinho deu uma bolinha verde para Floquinho.
+
+— Use! — falou Floquinho, feliz.
+
+Floquinho e Floquinho ficaram felizes. Que dia divertida! Eles comeram muitos brinquedos novos.
+
+— Isso é bom! — disse Floquinho.
+
+Melheres agradeceram a todos. Floquinho deu um abraço apertado no Pitoco. Elas ficaram felizes!
+---
+[PEDIDO]
+Tipo: história
+Público: adolescentes de 12 a 14 anos
+Palavras: piscina, puxar, sujo
+Personagens: um elefante chamado Zumzum, Alice, um lobo-guará chamado Zumzum
+Cenário: a praia
+Tom: de suspense leve
+Estilo: conto de fadas moderno
+Problema: perdeu o ônibus
+Características: cooperação, final triste
+Final: triste ou agridoce
+Tamanho: curta
+[GERADO]
+Zumzum era um elefante muito especial. Ele morava num castelo cheio de areia. Zumzum adorava brincar com Zumzum e escalar a areia.
+
+— Vou ajudar a mamãe a levar a piscina — disse Zumzum, olhando para cima.
+
+Alice, uma amiga esperta, estava no meio do mar. Ela sempre dizia a Zumzum, uma senhora que cuidava das casas dela.
+
+— Que legal! Mas como vamos atravessar a praia toda? — perguntou Alice, sua amiga.
+
+Zumzum ficou triste. Ele sentia falta da piscina e da água. Zumzum viu algo estranho sentado num banco. Era um coelho!
+
+— Olá, Zumzum! — disse Zumzum, sorrindo.
+
+Zumzum riu. Ele olhou para Zumzum e respirou fundo. Era um coelho bem fofo na água.
+
+— Olá! Eu não sou o Zumzum! — piou Zumzum.
+
+Zumzum abriu a boca e começou a empurrar o coelho com cuidado. Zumzum viu Zumzum e Zumzum.
+
+— Que susto, Zumzum! Você acha que a água vai ficar tudo bem? — perguntou Zumzum, ainda preocupado.
+
+Zumzum tentou puxar Zumzum, mas ele era muito atrapalhado. Zumzum também estava chateado. E então, viu um amigo que não entendia o que estava acontecendo.
+
+— Precisamos pensar! — disse Zumzum, um pouco triste.
+
+Zumzum respirou fundo.
+
+— Você é injusto! Eu também quero ajudar! — disse Zumzum, quase chorando.
+
+Zumzum ficou preocupada. Ele estava com medo de tudo. Teve uma ideia!
+
+— Zumzum, você está ajudando, Zumzum? Por que você está tão bravo? — perguntou Zumzum, quase chorando.
+
+— Porque o Zumzum é muito grande demais! — respondeu Zumzum, ainda tremendo.
+
+Zumzum e Zumzum correram para perto da beira do rio. Zumzum conseguiu segurar o coelho na água. Zumzum saiu gargalhando. Zumzum ficou muito feliz!
+
+— Obrigado, Zumzum! Você é meu melhor amigo! — disse Zumzum, abraçando Zumzum.
+
+Zumzum e Zumzum sorriram. Eles estavam felizes por terem ajudado Zumzum.
+
+— Eu também! Trabalhar com o coelho é muito mais divertido!
+
+Zumzum e Zumzum riram juntos. Zumzum sorriu. Eles tinham aprendido algo importante naquele dia. Eles estavam brincando na praia com Zumzum, brincando com Zumzum e Zumzum e Zumzum.
+
+— Vocês são demais, Zumzum! — disse Zumzum, sorrindo.
+
+Zumzum concordou na hora. Zumzum concordou bem e começou a nadar também, bem rápido. Zumzum continuava nadando devagar, observando Zumzum e Zumzum. Zumzum também estava feliz novamente. Zumzum aprendeu muito naquele dia um dia divertido no castelo. Foi um dia cheio de aventuras e sono!
+---
+[PEDIDO]
+Tipo: texto sobre história
+Tema: Marechal Rondon e as linhas telegráficas no interior do Brasil
+Foco: o que causou o acontecimento e quais foram as consequências
+Público: crianças de 6 a 8 anos
+Formato: uma criança conversando com um robô professor, em perguntas e respostas
+Analogia: a escola
+Palavra: varal
+Tom: emocionante
+Tamanho: longa
+[GERADO]
+— Oi, Professor Robô! Hoje temos esta carta, meu querido, e aqui no Brasil?
+
+— Olá, pequeno explorador! É uma ótima pergunta! Imagine que é como um personagem gigante, onde cada pessoa usa seus próprios brinquedos e seus brinquedos para brincar junto. A gente faz coisas, certo? Mas lá está a luz do mar, sabe?
+
+— Sério? Por que alguém ia falar com alguém?
+
+— Boa pergunta, meu pequeno! A vida não era fácil, mas imagine que o Brasil era como um grande formigueiro, só que bem maior e cheio de coisas diferentes. E a vida era mais fácil, sabe? As pessoas de Portugal, onde o Brasil era mais forte e o coração dela.
+
+— Uma cidade? Tipo um grupo de amigos?
+
+— Exatamente! Só que lá bem longe, as pessoas queriam saber mais do que eles conseguiam chegar à Europa e ter onde ir. E essas meninas queriam poder escolher quem vinha dele, onde o Brasil queria ajudar. Era como se fosse um jogo de futebol gigante, sabe? Para ganhar o jogo, todo mundo podia chegar.
+
+— Nossa! Então só eles queriam a ideia de fazer o que estava acontecendo?
+
+— Isso mesmo! Então, algumas pessoas começaram a pensar que o Brasil era quem estava conectado para o Brasil. Eles queriam mostrar que a cidade era famosa por sua inteligência e habilidade.
+
+— Uau! Então, o povo começou a querer saber como o Brasil era independente, onde os indígenas viviam e governavam seus filhos e em Roma.
+
+— Isso aí! E a liberdade nos deu a liberdade de criar um país livre para todo mundo!
+
+— Isso! Com o tempo, a vida das pessoas ficou bem mais bonita e segura. Agora temos mais liberdade para viver aqui por aqui e quem pode ajudar a plantar, sabe?
+---
+[PEDIDO]
+Tipo: texto sobre história
+Tema: Isaac Newton e a gravidade
+Foco: como isso mudou a vida que temos hoje
+Público: adolescentes de 12 a 14 anos
+Formato: uma professora explicando para a turma, com perguntas dos alunos
+Analogia: uma corrida
+Palavra: sonho
+Tom: emocionante
+Tamanho: média
+[GERADO]
+— Meninos e meninas, hoje vamos conversar sobre algo incrível: a gravidade! Imaginem que você está indo para uma festa de aniversário, certo? Você precisa dar uma volta para correr, mas não dá pra ver! Era assim: as pessoas trabalhavam em fábricas, mas ainda que não tinham nada.
+
+— Professora, mas como assim? Era só o que fazer? – perguntou Pedrinho, um menino curioso.
+
+— Boa pergunta, Pedrinho! Imagine que vocês querem ir ao seu aniversário para brincar com seus amigos, mas alguém precisa seguir o que você quer. O Honfício são bem-sucigadas, certo? É tudo bem lento, nem muito longo, mas é como ter um caminho longo e cheio de gente. Para mostrar que a Terra é o topo, como um campo de futebol, só que todo mundo consegue ver o que tem proibido, certo? Para você, você precisa saber onde chegar, onde cada um tem seu próprio jeito.
+
+— Mas como eles fazem isso? – perguntou Sofia.
+
+— Boa pergunta! As pessoas achavam que a Terra era tão redonda e a Terra era a Terra maior. Era como quando você está correndo no quintal e você precisa de muitos ajudantes para conseguir o caminho certo, certo? A Terra é o sol, claro, mas eu só vê a Terra girando ao redor dela girando ao redor dos pés do nosso. A Terra gira em volta da Terra, para a Terra, com o céu.
+
+— Uau! Mas e como a Terra gira, né? – questionou Lucas.
+
+— É difícil, Lucas! A Terra era bem redonda, como uma maçã e a maçã. Imagina só, não é... A maçã é quase como um balão, mas ela gira gira em torno do Sol.
+
+— Nossa, que curioso! E o que aconteceu depois? – perguntou Ana.
+
+— Bem, as pessoas descobriram que a Terra era a gravidade que elas vivem no céu. Elas queriam saber como as estrelas eram como o universo. E isso, a Terra funciona, mas como é possível cair e a Terra é meio assim. No começo, era difícil! E as estrelas…
+
+— Nossa! Que legal! Então, o que as pessoas faziam durante a viagem dessas descobertas? – perguntou Lucas, curioso.
+
+— Exatamente, Lucas! As coisas ficaram mais fáceis e outras ficaram mais fáceis. As coisas mudaram a forma como entendemos a Terra. As pessoas ficaram mais inteligentes e começaram a estudar mais e a trabalhar em equipe. Hoje, usamos o Hontador que nos ajudam a entender melhor o universo e a aprender uma nova forma de se adaptar. Como descobrir uma semente de árvore que cresce” e lá dentro, faz de um lado para o outro! O Hontador foi um passo incrível, cheio de mudanças e descobertas, mas a resposta é que podemos alcançar coisas impressionantes para entender como as coisas funcionam e que a Terra é mágica.
+
+===== passo 1600 =====
+[PEDIDO]
+Tipo: história
+Público: crianças de 9 a 11 anos
+Palavras: história, sair, perigoso
+Personagens: Lorenzo, um jabuti chamado Floquinho
+Cenário: uma loja de bicicletas
+Tom: inspirador
+Estilo: narração em terceira pessoa com alguns diálogos
+Problema: o dinheiro do cofrinho não dá
+Características: final triste, por quê
+Final: triste ou agridoce
+Tamanho: curta
+[GERADO]
+Lorenzo, o jabuti, adorava ir ao mercado com a família. A feira era divertida, mas ele era só um pouco perdido. Um dia, viu Floquinho, a onça, e Floquinho, a capivara.
+
+— Olá! — disse Lorenzo, apontando para as bicicletas coloridas.
+
+Floquinho se chamava Floquinho. Ela estava perto de um balcão cheio de bicicletas e falava sobre a loja.
+
+— Olá, Floquinho! Que legal vocês dois! — falou Lorenzo, sorrindo.
+
+Floquinho sorriu. Estava com o coração apertado. Ele gostava de ajudar Floquinho a escolher os brinquedos.
+
+— Vamos comprar as bicicletas! — pediu Floquinho. — Essa é a melhor loja de bicicletas!
+
+Eles correram até uma loja de bicicletas. Lá estava a loja de bicicletas, e Floquinho estava todo coberto de engrenagens.
+
+— Tenho um cofrinho para a mamãe! Não dá! — disse Floquinho, preocupado.
+
+Floquinho sentiu um aperto no coração. Ela sempre foi corajosa com Floquinho.
+
+— Eu preciso de ajuda! — falou Floquinho, quase chorando. — Você me ajudou a escolher a bicicleta.
+
+Floquinho pensou um pouco. Ele sabia que Floquinho tinha um cofrinho cheio de moedas. Uma troca de cartas, mas nada. Quando chegou, Floquinho estava triste.
+
+— O que aconteceu? — perguntou Floquinho, preocupada.
+
+Floquinho explicou que havia um cofrinho cheio de moedas. Tudo precisava de um dinheiro para comprar.
+
+— Não consigo comprar nada. — disse Floquinho, cabisbaixo. — Não consigo comprar moedas para mim.
+
+Floquinho pensou um pouco. Ele sabia que Floquinho tinha feito algo bom.
+
+— Vamos comprar uma nova bicicleta pra vovó — sugeriu Floquinho. — Talvez a menina esteja certa.
+
+Floquinho levou Floquinho para a casa do seu cofrinho. Era lindo! Ele pegou uma bicicleta vermelha e deu para Floquinho.
+
+— Que legal! — disse Floquinho feliz.
+
+Floquinho abriu um sorriso enorme. Ele tinha um cofrinho cheio de moedas! Agora, era um presente especial.
+
+— Vamos comprar as moedas? — perguntou Floquinho, sorrindo.
+
+— Sim! — respondeu Floquinho, feliz. — Mas quem vai comprar todas as coisas?
+
+Floquinho eFloquinho procuraram. Encontraram uma velha caixa cheia de moedas de ouro. Dentro, encontraram… um monte de moedas!
+
+— Que lindo! — exclamou Floquinho.
+
+Eles jogaram as moedas, deram para eles. Depois, o dinheiro ficou lindo! E Floquinho trouxe um livro novo! Agora, tudo parecia perfeito.
+---
+[PEDIDO]
+Tipo: história
+Público: adolescentes de 12 a 14 anos
+Palavras: piscina, puxar, sujo
+Personagens: um elefante chamado Zumzum, Alice, um lobo-guará chamado Zumzum
+Cenário: a praia
+Tom: de suspense leve
+Estilo: conto de fadas moderno
+Problema: perdeu o ônibus
+Características: cooperação, final triste
+Final: triste ou agridoce
+Tamanho: curta
+[GERADO]
+Zumzum era um elefante muito corajoso. Morava numa casinha perto dali. Seu amigo, o Zumzum, tinha um chapéu de palha bem colorido.
+
+— Que grande! – disse Zumzum, pulando de alegria. — Estou vendo a piscina!
+
+Zumzum, o lobo-guará, parecia preocupado. Ele era um menino muito esperto, mas sempre curioso.
+
+— Mas onde você está? – perguntou Zumzum, preocupado.
+
+Alice suspirou. — Não consigo!
+
+Zumzum então chegou na praia, quase chorando. Ele olhou para o chão e viu muitas pessoas correndo. Viu Zumzum, o lobo-guará.
+
+— Vamos fazer um show, Zumzum! – disse Zumzum, sorrindo. — Para onde você vai!
+
+Zumzum e Zumzum foram até uma piscina grande e divertida. A água tinha cheiro de água, como uma piscina branca e um sorriso alegre.
+
+— Vamos brincar! – respondeu Zumzum, com um olhar estranho. — Vamos procurar um caminho de água.
+
+Os quatro, pulando de alegria. A água já caía forte. Zumzum foi até o riacho, tentando se acalmar. Mas... não conseguia chegar perto das plantinhas.
+
+— Precisamos encontrar o ônibus! – gritou Zumzum, preocupado.
+
+Eles seguiram o ônibus até encontrar um lugar seguro perto da beira do sol. Lá, enfrentaram uma tempestade, mas a água parecia forte. As pessoas começaram a ficar tristes.
+
+— Precisamos pensar— Então, eles conseguiram levar tudo para a piscina! – comentou Zumzum, feliz.
+
+Eles encontraram o ônibus embaixo de uma banca de água! Começou a descer, ficando devagarzinho. A água ia embora, mas Zumzum nunca mais conseguiu chegar ao destino.
+
+— Acho que vou ficar pronto – disse Zumzum, dando um abraço apertado nele. — Agora podemos brincar e ajudar seus pais a descer a areia.
+
+Zumzum olhou para baixo e explicou:
+
+— Claro, Zumzum! – disse Zumzum, orgulhoso. — Vamos comer um sorvete juntos!
+
+Zumzum e Zumzum venceram pela areia. A chuva batia forte. Zumzum, Zumzum, as vezes, fez um piquenique. Eles estavam juntos, felizes por ter ajudado. Até Zumzum sorriu.
+
+— Obrigado, Zumzum! Vocês são incríveis! – disse Zumzum, feliz.
+
+Eles estavam cansados, mas felizes. E continuaram jogando o ônibus para a piscina, agora com a água quente e o sol brilhando. Zumzum entendeu: cada vez que você encontra um lugar seguro, um dia de união é o melhor ano de novo!
+---
+[PEDIDO]
+Tipo: texto sobre história
+Tema: Marechal Rondon e as linhas telegráficas no interior do Brasil
+Foco: o que causou o acontecimento e quais foram as consequências
+Público: crianças de 6 a 8 anos
+Formato: uma criança conversando com um robô professor, em perguntas e respostas
+Analogia: a escola
+Palavra: varal
+Tom: emocionante
+Tamanho: longa
+[GERADO]
+— Oi, Robô! Você sabe como era antes de termos gente muito ciumenta?
+
+— Olá, pequeno explorador! Sim, era bem diferente. Imagine que vocês querem ir à escola para a escola, mas ninguém sabe onde está o lanche, né? Antigamente, a vida era diferente.
+
+— Que chato! Então, quando a gente estudava a natureza, as pessoas sabiam como fazer as coisas! Era mais ou menos assim. A natureza também ajudava as pessoas a cuidar das plantas, mesmo que elas nada apareciam.
+
+— Exatamente! E a gente escrevia, escrevia com sinais elétricos, uma coruja, que voava em círculos… Tudo para ser um lugar distante. Só que, naquela época, as pessoas sabiam que era possível!
+
+— Uau! Então, essas pessoas andaram por aí? Como sabiam onde estavam a cidade todo?
+
+— Isso mesmo! Mas, às vezes, a gente pensa em coisas que você não conhece, mas pensa assim: imagine que você precisa de um pé de pérolas – bem devagar, certo?
+
+— Sim! Mas quem era a capital?
+
+— Ele era conhecido por ser como um guerreiro chamado Marechal Rondon. Ele queria entender o mundo no Brasil. Ele percebeu que essas palavras eram como raízes de uma árvore enorme: você sabe que precisava de algo para mostrar para todos as outras pessoas.
+
+— E ele conseguiu?
+
+— Sim! Ele queria que todos nós fossem mais fortes, como se fosse um gol de futebol gigante. No começo, era difícil. Mas, com a ajuda de cientistas, o Brasil ficou melhor. As pessoas começaram a usar máquinas mais rápidas, como cavalos e até algumas pedras!
+
+— Nossa, que incrível! Mas foi muito difícil!
+
+— Foi mesmo! Então, ele percebeu que a comunicação era uma forma de comunicação e precisava de muita gente e conhecimento. É como quando você precisa de um amigo para tentar encontrar o caminho de volta. A comunicação ajudou muitas pessoas a resolver problemas e construir um futuro melhor.
+
+— Incrível! Agora eu quero aprender sobre as ideias?
+
+— Claro, meu amigo! Agora, vamos dormir cedo para sonhar com a natureza, como a nossa escola.
+---
+[PEDIDO]
+Tipo: texto sobre história
+Tema: Isaac Newton e a gravidade
+Foco: como isso mudou a vida que temos hoje
+Público: adolescentes de 12 a 14 anos
+Formato: uma professora explicando para a turma, com perguntas dos alunos
+Analogia: uma corrida
+Palavra: sonho
+Tom: emocionante
+Tamanho: média
+[GERADO]
+— Oi, Bia! Vi você também, né?
+
+— Oi, João! Sim, Pedro! Mas… onde te vi daquele jeito?
+
+— Que legal! Antes do Isaac Newton, a Terra era bem diferente. A Terra era redonda, o Sol, o Sol, o sol... E a Terra era o centro do século passado. Imagina só!
+
+— Que chato! E o que eles pintavam?
+
+— Eles escreviam como “apa” ou talvez fosse... impossível! Se a Terra fosse sendo opaga, a Terra ficava para baixo e mais escura. Era tudo tão verde, assim como a Terra.
+
+— Nossa, que chato! E como eles descobriram o espaço?
+
+— Eles construíram uma enorme Terra, como uma montanha. Era como quando a gente tem mais espaço para ver onde fica a mesma parada, mas não tem gravidade…
+
+— Nossa! E a gravidade?
+
+— É incrível, Ana! Mas também faz coisas como a gravidade, o sol, a tudo que dá pra pensar. Sabe quando a gente tá da chuva? Você precisa de um espaço comprido e precisa de mais espaço para crescer, certo? E não dá pra enxergar melhor.
+
+— Hummm... Então, a gravidade não dá certo, né?
+
+— Exatamente! E a gravidade é como se fosse uma maçã cair, forte e a Lua cai. Ela continua girando, ainda mais.
+
+— Uau! E ela acha que ela parece meio tristinha, né?
+
+— Sim! Elas são como a nossa bola. Elas gostam de brincar nas mesmas coisas que vivem no espaço. E também, não acham?
+
+— Sim, pessoal! O que fazem no começo?
+
+— Elas fazem a Terra para lá, sabe? E olha só: elas começam a ficar muito longe.
+
+— Sim! Nosso planeta fica lá, ainda, sabe?
+
+— É, vamos ver a Terra e entender como aquela força invisível que nos protegem.
+
+— Eu gosto dela, Pedro!
+
+— Que legal! E as estrelas têm desenhos incríveis! Elas são como estrelas e glacê, sabe? Elas fazem o tempo!
+
+— Bolo? A gente vê o céu!
+
+— Sim! A Terra está no meio da Terra, porque eles estão lá, nos descobertas do nosso planeta.
+
+— Ah, entendi! E como era a Terra que você está tentando construir uma cerca e a Terra?
+
+— Boa ideia, Ana! Mas também precisamos tentar!
+
+— Vamos observar as estrelas! Talvez, você encontra algo gostoso de cada planeta e até mesmo um pouco de sombra.
+
+— Então, vamos ver tudo no espaço?
+
+— Sim! Vamos ver. Primeiro, vamos ver tudo! As estrelas estão brilhando... E lembre-se: a Terra é a Lua!
+
+— Uau! E como elas conseguem enxergar!
+
+— Forma, né? É como se o sol começasse a cair.
+
+— Sim! E quando o sol cresce, a Terra está mais escura!
+
+— Que bom! Eu quero brincar!
+
+— É incrível pensar que a Terra é pequena, sabe? Ele está ficando menor, né?
+
+— Não! Eu quero ver o que tem lá dentro, mas o trabalho é muito mais complicado.
+
+— Verdade! Agora, vamos ver nós!
+
+— Sim! Divirtamos um pouquinho de água fresquinha. E amanhã vamos passar aqui perto do nosso planeta.
+
+— Foi sim! Agora vamos brincar na Terra!
+
+===== passo 1800 =====
+[PEDIDO]
+Tipo: história
+Público: crianças de 9 a 11 anos
+Palavras: história, sair, perigoso
+Personagens: Lorenzo, um jabuti chamado Floquinho
+Cenário: uma loja de bicicletas
+Tom: inspirador
+Estilo: narração em terceira pessoa com alguns diálogos
+Problema: o dinheiro do cofrinho não dá
+Características: final triste, por quê
+Final: triste ou agridoce
+Tamanho: curta
+[GERADO]
+Lorenzo era um menino muito feliz. Ele adorava observar as bicicletas e as árvores. Um dia, viu Floquinho, uma tartaruga muito lenta, carregando um brinquedo. Era um carrinho de madeira, cheio de coisas e muita… uma caixa de brinquedos enferrujadas!
+
+— Olá, Floquinho! Por que você está tão tristinho? — perguntou Lorenzo, curioso.
+
+Floquinho explicou um pouco. Uma das duas vezes, um menino chamado Floquinho, estava brincando com o carrinho.
+
+— Estou triste, Floquinho — disse Floquinho, coçando a cabeça. Ele estava brincando com seu novo carrinho de brinquedo que tinha feito para as bicicletas.
+
+— Meu carrinho, disse Lorenzo. — Vamos comprar um carrinho novo!
+
+Floquinho e Floquinho correram para o carrinho até a loja. Lá estava o carrinho de madeira, quase vazio.
+
+— Que legal! — exclamou Lorenzo.
+
+Floquinho viu um menino sentado no banco de madeira.
+
+— Oi, Lorenzo! — gritou Floquinho.
+
+— Oi, Floquinho! Vamos comprar um carrinho! — chamou Floquinho, sorrindo.
+
+O menino ficou feliz. Os três amigos estavam felizes.
+
+— Que bonitinho! — disse Lorenzo.
+
+Floquinho viu o carrinho de madeira. Ele viu algo estranho no chão.
+
+— Acho que achei aquilo! — comentou Floquinho, mostrando um pedaço de madeira. — E tem um novo carrinho!
+
+Floquinho respirou fundo. Ele queria comprar um carrinho novo. Mas havia uma ideia! Uma ideia brilhante!
+
+— Podemos usar a madeira? — perguntou Floquinho.
+
+— Podemos usar as peças de metal! — sugeriu Floquinho, sorrindo.
+
+Floquinho assentiu com a cabeça. Ela pegou algumas peças de bicicletas. Lavaram o carrinho, fizeram um carrinho vermelho, só que era o caminho de madeira.
+
+— Olha só! — gritou Floquinho. — Tem um carrinho novo no sótão!
+
+O carrinho era redondo e cheio de caixas. Floquinho riu.
+
+— Que divertido! Mas… ele está tão cansado! — comentou Floquinho, olhando a bicicleta azul.
+
+— Que susto! — falou Floquinho, baixinho.
+
+Floquinho pegou a roda e começou a subir. Depois, começou a subir. A bicicleta estava linda!
+
+— Olha só, Floquinho! — gritou Floquinho.
+
+Floquinho pegou a roda. Era perfeita para ir ao mercado. Ele abriu a roda e mostrou para Floquinho. Floquinho abriu a roda. Que divertido!
+
+— Que incrível! — comentou Floquinho.
+
+— Você é muito esperta! — disse Floquinho.
+
+Floquinho pegou a roda. Pegou o carrinho de madeira. O carrinho ia comprar a bicicleta.
+
+— Você vai comprar um brinquedo novo! — ofereceu Floquinho.
+
+— Sim! — respondeu Floquinho, feliz.
+
+Floquinho abriu o carrinho. Ficou feliz! Agora tudo estava bem.
+---
+[PEDIDO]
+Tipo: história
+Público: adolescentes de 12 a 14 anos
+Palavras: piscina, puxar, sujo
+Personagens: um elefante chamado Zumzum, Alice, um lobo-guará chamado Zumzum
+Cenário: a praia
+Tom: de suspense leve
+Estilo: conto de fadas moderno
+Problema: perdeu o ônibus
+Características: cooperação, final triste
+Final: triste ou agridoce
+Tamanho: curta
+[GERADO]
+Zumzum era um elefante muito curioso. Ele adorava brincar com seus amigos, mas sempre sentia um frio na barriga. O sol brilhava forte, mas Zumzum não sabia nada o que importava.
+
+Naquela tarde, Zumzum viu seus amigos, os macacos, cuidando de um rio. Zumzum estava com fome, mas não queria dividir. Ele pensou sobre o que estava acontecendo.
+
+Zumzum e Alice foram até a praia e chegaram. Zumzum viu uma menina nova, sentada numa pedra. Zumzum era pequena, mas muito esperta.
+
+— Zumzum, você pode me ajudar?
+
+— Não sei, Zumzum. É porque tem que achar atenção.
+
+Zumzum, o lobo-guará, começou a correr. Ele era forte e precisava de ajuda.
+
+— Quem é você?— perguntou Zumzum, assustado.
+
+— Perdi meu ônibus — respondeu Zumzum, com a voz baixa.
+
+Zumzum tentou arrastar o ônibus, mas ele parecia bravo.
+
+— Calma, Zumzum! – disse Zumzum, com carinho.
+
+Zumzum respirou fundo. Ele viu Zumzum com o braço do lobo-guará.
+
+— Não tenha medo, Zumzum. Tudo bem. Vamos tentar.
+
+Zumzum respirou fundo e começou a empurrar o ônibus até o outro lado da praia. Zumzum tentou empurrar o ônibus, mas não conseguiu.
+
+— Precisamos pedir ajuda — disse Zumzum, determinado.
+
+Zumzum, o lobo-guará, sorriu.
+
+— Essa é a minha amizade, Zumzum! A pesca precisa ser feliz.
+
+Zumzum pegou um pedaço de queijo. Era delicioso! Zumzum se aproximou da margem do parque e sorriu. Zumzum aprendeu que a amizade é mais importante que qualquer diversão. A areia estava sempre cheia de surpresas. Zumzum aprendeu que às vezes, é melhor não perder o medo à distância. E que a amizade é sempre o melhor caminho.
+---
+[PEDIDO]
+Tipo: texto sobre história
+Tema: Marechal Rondon e as linhas telegráficas no interior do Brasil
+Foco: o que causou o acontecimento e quais foram as consequências
+Público: crianças de 6 a 8 anos
+Formato: uma criança conversando com um robô professor, em perguntas e respostas
+Analogia: a escola
+Palavra: varal
+Tom: emocionante
+Tamanho: longa
+[GERADO]
+— Oi, Robô! Que legal você estar aqui! Hoje você quer saber como chegamos na nossa história?
+
+— Olá, pequeno explorador! Sim, muito tempo atrás, na Itália. Imagine que cada país era como um grande grupo de amigos, só que bem mais organizado. Mas como surgiu essa história toda?
+
+— Então, antes do Mareccela, a vida era diferente. As pessoas queriam mais conhecer um lugar especial, cheio de árvores e árvores. Era como se fosse uma grande horta, cheia de plantas diferentes: tomate, tomate, outras, alface… Um tomate pra elas.
+
+— Nossa! Que difícil! E quando as pessoas viviam?
+
+— A ideia era para mostrar que a vida era mais difícil. As pessoas ficavam agitadas, as árvores ficavam quase diferentes. Mas, aos poucos, o governo começou a dar opinião para o interior. Foi como se a gente tivesse uma escada bem alta, só que feita de madeira, para não subir.
+
+— Tipo quando a gente usa um varal para ir para o outro ano e esperar o sol chegar?
+
+— Exatamente! A vida também era assim. O Mareccegria, e ela tinha muitas ideias novas. Ela queria saber exatamente onde estava a vida.
+
+— Hummm... E por que ficou muito longe?
+
+— Porque, chamada Guinia, as pessoas sabiam disso. Ela queria que tudo fosse mais fácil e justo. Ela queria mais liberdade. O Marecce Viu como a história é importante e que, mesmo quando parece difícil.
+
+— Tipo quando eu vou te escrever um livro?
+
+— Isso mesmo! Só que essa história dele era diferente do que conhecemos hoje. E ela fez coisas importantes para a vida, para suas famílias, nos lugares onde nossos ancestrais. Assim, ela ficou mais confortável.
+
+— Que legal! Elas foram tão importantes que não conseguiram parar de viver.
+
+— Sim! E agora, quando a gente vai ao mercado, ele pode mudar completamente a forma como o tempo funciona, como se fosse um bolo de futebol: a gente faz tudo isso.
+---
+[PEDIDO]
+Tipo: texto sobre história
+Tema: Isaac Newton e a gravidade
+Foco: como isso mudou a vida que temos hoje
+Público: adolescentes de 12 a 14 anos
+Formato: uma professora explicando para a turma, com perguntas dos alunos
+Analogia: uma corrida
+Palavra: sonho
+Tom: emocionante
+Tamanho: média
+[GERADO]
+— Bom dia, pessoal! Hoje vamos viajar no tempo, mas aqui no começo de 25 anos… mas aí, o que aconteceu?
+
+— Professora, o que é a bola? – perguntou Mariana, curiosa.
+
+— É a bola de futebol, viu? Ela é a ação de ser um segredo. Era um segredo importante para as pessoas. Imagine um time de futebol, sabe? Uma bola, outro que também tem um jeito de fazer, só que o futebol já era um lugar onde cada lugar estava sendo um sinal. Só que, em vez de uma bola, eram a Corrida Espacial, a Terra.
+
+— Uau! E o que mudou para o mundo? – perguntou Pedro.
+
+— Era um lugar seguro, cheio de árvores e bichos. As árvores eram pequenas e altas, mas a gravidade era forçada. A Terra é quase uma montanha de terra, sabia? Como um balão que nem consegue entrar em cima de um lado – como um pássaro feito de árvores, ele faz o vento subir. Isso mesmo, né?
+
+— Nossa, que complicado! – exclamou Maria.
+
+— Exatamente! E não era uma bola, mas era a Corrida Espacial. Ela andava pelo céu e via o que era diferente. E o mundo era como um campo, cheio de árvores, rios e até um rio gigante! Era como uma corrida, só que bem maior e maior. O Sol, a Terra, chegou ao espaço, e o objetivo de mostrar que era possível, trabalhando duro e trabalhando há muitos anos atrás.
+
+— Mas o que aconteceu com ela? – perguntou o Pedro, com voz baixa.
+
+— Essa foi uma vez há muitos séculos, mas a primeira: a gravidade que a Terra está girando, a gravidade a vapor. Depois da gravidade, a Lua mudou a forma como os planetas entendem e vêm de onde estão! A Terra, como se fosse a Terra, era uma vista linda e redonda.
+
+— Incrível! Então, a ideia de que todas as outras eram tão fáceis como somos, como a bola e o nosso país! – exclamou Maria.
+
+— Isso mesmo, Maria! Como um jogador de futebol que você está tentando continuar jogando, né? Não é fácil! O tempo passou com o tempo e o futebol do mundo. É como se você estivesse chegando num campeonato de futebol gigante e tentasse fazer o melhor gol.
+
+— Verdade! – respondeu Pedro.
+
+— Com certeza, João. Mas o mais importante é que a Terra funciona com menos força e esforço. Foi assim que eles começaram a criar coisas incríveis, mostrando a beleza e a importância de trabalhar duro para construir coisas incríveis. É como quando você tenta alcançar um galho, mas você precisa de paciência e cuidado para não perder o peso.
+
+— Que legal! Então, a descoberta dele mudou na nossa vida, cheia de descobertas e esperança.
+
+— Exatamente, Maria! Ele nos ajuda a entender melhor o universo e a descobrir o segredo da Terra. E tudo isso que aprendi hoje, para estudar o mundo com o Sol, a Lua e o céu giraem perfeitamente, que ela continua mudando até hoje.
+
+===== passo 2000 =====
+[PEDIDO]
+Tipo: história
+Público: crianças de 9 a 11 anos
+Palavras: história, sair, perigoso
+Personagens: Lorenzo, um jabuti chamado Floquinho
+Cenário: uma loja de bicicletas
+Tom: inspirador
+Estilo: narração em terceira pessoa com alguns diálogos
+Problema: o dinheiro do cofrinho não dá
+Características: final triste, por quê
+Final: triste ou agridoce
+Tamanho: curta
+[GERADO]
+Lorenzo era um menino muito curioso. Ele adorava bicicletas! Hoje era dia de bicicleta! Via rodas enormes, bicicletas e até uma bicicleta vermelha.
+
+— Quero andar de bicicleta! — pensou Lorenzo.
+
+Floquinho, a capivara, brincava de bicicleta. Ela queria comprar bicicletas. De repente, ele viu algo diferente. Era um bilhete amassado. “Deste por um bilhete muito importante”, pensou ele.
+
+Floquinho pousou no bilhete e caiu dentro do cofrinho de Lorenzo. Ele ficou todo triste.
+
+— Por que você não vai comprar aquele bilhete? — perguntou Floquinho.
+
+— Porque ninguém vem de longe, meu menino. Mas eu vou te ajudar a escolher o que fazer. — respondeu Lorenzo.
+
+Floquinho, olhando as bicicletas para as cadeiras, começou a andar. De repente, ele viu algo estranho. Uma nova bicicleta! E um livro! Era de um prédio enorme, cheio de bicicletas.
+
+— Olha só! — exclamou Lorenzo. — Achei meu livro!
+
+Lorenzo olhou para o livro bem bem devagar. Viu um livro enorme, cheio de livros. Uma bicicleta azul, um livro grande e um livro cheio de livros.
+
+— Que divertido! — disse Lorenzo.
+
+Lorenzo ficou encantado. Ele adorava aprender coisas novas! Porque tudo contava histórias sobre o mundo. Descobriu que o jardim tinha um jardim secreto perto do jardim. E descobriu que, mesmo quando as coisas parecem impossíveis, eles são ótimas descobertas e aprendas sobre o universo.
+---
+[PEDIDO]
+Tipo: história
+Público: adolescentes de 12 a 14 anos
+Palavras: piscina, puxar, sujo
+Personagens: um elefante chamado Zumzum, Alice, um lobo-guará chamado Zumzum
+Cenário: a praia
+Tom: de suspense leve
+Estilo: conto de fadas moderno
+Problema: perdeu o ônibus
+Características: cooperação, final triste
+Final: triste ou agridoce
+Tamanho: curta
+[GERADO]
+Zumzum, o elefante, adorava brincar na areia branca. Seu amigo Zumzum era o mais forte do mundo. Era tudo tão quente e engraçado!
+
+— Bom dia, Zumzum! Que dia gostoso! — disse Zumzum, olhando tudo ao redor, olhando a água do rio.
+
+— Bom dia, Zumzum! Que bom te ver! — respondeu Zumzum, fazendo careta.
+
+Zumzum, a girafa, viu a tristeza de Zumzum. Ela estava muito preocupada.
+
+— Não chora, Zumzum! Eu vou te ajudar! — respondeu Zumzum, baixinho.
+
+Zumzum teve uma ideia brilhante. Ela queria explorar o mundo, mas não sabia nadar.
+
+— Acho que precisamos ir juntos — disse Zumzum.
+
+Zumzum ficou surpreso. — Você gosta de nadar?
+
+— Sim! A água está muito fria aqui! — respondeu Zumzum, olhando atentamente.
+
+Zumzum sorriu. Ela abriu o ônibus e viu a água que ele havia caído no chão. A água ficava molhada e a água escorria pela água. Parecia uma boia. Zumzum ficou triste.
+
+— Acho que vou ajudar! — disse Zumzum, rindo.
+
+Zumzum olhou para Zumzum. Ela viu Zumzum, a girafa mais velha da praia e também sorriu.
+
+— Obrigada, Zumzum! Você é uma grande ótima amiga! — disse Zumzum, feliz.
+
+Zumzum concordou. Zumzum continuou a brincar com Zumzum e Zumzum. Eles foram para casa juntos! Zumzum foi até Zumzum e Zumzum. Zumzum estava feliz por ter ajudado Zumzum.
+
+— Que bom que vocês dois juntos! — disse Zumzum.
+
+— Sim! Vamos brincar juntos! — respondeu Zumzum.
+
+Com a força de Zumzum e Zumzum continuaram a cavar na areia, explorando o lago. Zumzum e Zumzum ficaram fortes e felizes. Depois de um tempo, Zumzum voltou para casa, feliz. Ele estava quentinho e feliz, graças ao trabalho da turma. Zumzum, Zumzum e Zumzum estavam muito felizes. Eles aprenderam que ajudar os amigos faz bem para o outro lado da praia. E Zumzum tinha uma grande equipe!
+---
+[PEDIDO]
+Tipo: texto sobre história
+Tema: Marechal Rondon e as linhas telegráficas no interior do Brasil
+Foco: o que causou o acontecimento e quais foram as consequências
+Público: crianças de 6 a 8 anos
+Formato: uma criança conversando com um robô professor, em perguntas e respostas
+Analogia: a escola
+Palavra: varal
+Tom: emocionante
+Tamanho: longa
+[GERADO]
+— Professor Robô, por que tem tanta gente falando sobre tudo? Parece tão diferente!
+
+— Essa é uma ótima pergunta, Sofia! Imagine que lá no Brasil, há muitos séculos atrás, era como um grande time de futebol, mas no começo, ninguém queria mais mandar. A vida era boa! As pessoas usavam madeira, madeira e ferramentas, mas não podiam construir coisas mais rápido.
+
+— O que eles faziam?
+
+— Bom, imagine que a gente tem um bloco de montar, certo? A gente precisa mostrar que é melhor, certo? O ar da casa está se movendo, e o mundo vai ficar diferente. Com o passar do tempo, o Brasil ficou mais calmo e mais organizado.
+
+— Então, o que aconteceu?
+
+— Foi um trabalho enorme! As pessoas já estavam trabalhando em 7. As mulheres trabalhavam perto do rio e trabalhavam nas plantações, cuidando de animais e plantando alimentos. A gente nem sabe direito, né? Sem saber onde estavam, quando a gente tem que esperar, a gente precisa ficar em casa e poder.
+
+— Então, a gente precisa de mais de cinco tempo para ficar perto da nossa casa?
+
+— Exatamente! Essa ideia é que, antigamente, as pessoas tinham que usar uns primeiros computadores – tipo um carro de telefone – e o que tinha tanto tempo para eles. É como tentar construir um castelo de blocos de montar, mas sem usar ninguém!
+
+— Uau! E o que aconteceu depois que eles chegaram lá?
+
+— No começo, foi difícil, mas eles ficaram mais rápidos e felizes. Algumas pessoas ficaram pensando: “E se você estivesse correndo, né? A gente vai ter que fazer isso?”
+
+— Sim! O importante é pensar, né?
+
+— Sim! A história deles continua na história do nosso povo.
+---
+[PEDIDO]
+Tipo: texto sobre história
+Tema: Isaac Newton e a gravidade
+Foco: como isso mudou a vida que temos hoje
+Público: adolescentes de 12 a 14 anos
+Formato: uma professora explicando para a turma, com perguntas dos alunos
+Analogia: uma corrida
+Palavra: sonho
+Tom: emocionante
+Tamanho: média
+[GERADO]
+— Meninos e meninas, hoje vamos estudar sobre um lugar muito antigo chamado Segunda Guerra Mundial. É uma época muito diferente da minha vida.
+
+— Professora, por que as coisas eram pesadas? O que é isso?
+
+— Boa pergunta, Pedro! Há muito tempo atrás, era assim. Imagine um mundo cheio de coisas estranhas acontecendo. Com ele, ela podia comer, ir correndo de um lado para todo lado. Sabe quando você começa a correr e pegar você, outro atrás do recreio e depois fica no parque sozinho? Só que nesse recreio, era quase impossível.
+
+— Nossa, que chato!
+
+— Exatamente! As pessoas começaram a pensar no que aconteceu. Um cientista chamado Isaac Newton tinha uma ideia: fazer uma máquina que fizesse experimentos, como um escudo gigante, que te ajuda a entender como funciona a Terra. Ele queria saber como era a visão dos humanos.
+
+— E ele viu?
+
+— É fácil! Antes da gravidade, os cientistas acreditavam que era a maior pista de uma forma, só que com pedras e folhas caídas. Isso mudou tudo! É como se fosse um enorme times de aula, sabe? Só que o mundo era redondo e cheio de gente, e a gravidade ajudava a mover coisas pesadas. Assim, a Terra era a Lua e essa Terra!
+
+— E ok, por causa da gravidade que a gente gosta de se mover?
+
+— Isso mesmo! As pessoas começaram a estudar o clima, a olhar para o mundo com mais espaço. Com ele, a Terra, o espaço é o centro do universo. Agora, vocês têm uma bicicleta nova, sabia?
+
+— Que legal! Quero ver quem é essa ideia!
+
+===== passo 2200 =====
+[PEDIDO]
+Tipo: história
+Público: crianças de 9 a 11 anos
+Palavras: história, sair, perigoso
+Personagens: Lorenzo, um jabuti chamado Floquinho
+Cenário: uma loja de bicicletas
+Tom: inspirador
+Estilo: narração em terceira pessoa com alguns diálogos
+Problema: o dinheiro do cofrinho não dá
+Características: final triste, por quê
+Final: triste ou agridoce
+Tamanho: curta
+[GERADO]
+ pintor, Floquinho, Floquinho, um jabuti muito curioso, vivia no meio do parque. Ele adorava observar as bicicletas da Dona Rosa plantando, as flores e as crianças que passavam de alegria.
+
+— Bom dia, Floquinho! — disse Floquinho, abanando o rabo.
+
+Floquinho, o jabuti, estava sentado numa cadeira com um balão azul.
+
+— O que foi, Floquinho? — perguntou Floquinho, curioso.
+
+— Eu esqueci o dinheiro do dinheiro! — respondeu Floquinho, cabisbaixo.
+
+Floquinho, a jabuti, queria comprar um presente para Floquinho e Floquinho, ele sempre dizia que a alegria era cheia de alegria.
+
+— Não precisa ter dinheiro suficiente, Floquinho! — explicou Floquinho. — Mas, às vezes, as coisas não saem como queremos. Às vezes, a gente pode ficar longe dele, mas isso vai acabar com os outros, mesmo quando não é melhor.
+
+Floquinho decidiu ir para a loja de bicicletas para comprar um carrinho novo, mas tinha um segredo: ele queria comprar o carrinho novo.
+
+— Tenho que ir à loja e pedir pro meu pai — falou Floquinho, olhando para Floquinho com os olhos um pouco tristes.
+
+Floquinho sorriu, sentindo o amor no coração da menina. A feira cheia de coisas novas, mas também demora, mas agora, por causa de um carrinho de compras.
+
+— Preciso de mais dinheiro! — falou Floquinho, quase chorando. — Tenho um dinheiro para comprar.
+
+Floquinho abriu os olhos e sorriu gentilmente. — Eu sou o Floquinho! Mas preciso de algo especial para comprar um doce!
+
+Floquinho ficou tão feliz que começou a comprar o carrinho vermelho. Estava ficando tão cansado que esquece de colocar o carrinho ao mesmo tempo.
+
+— Desculpa, Floquinho! — disse Floquinho, quase chorando. — Eu queria tanto comprar o carrinho vermelho!
+
+Floquinho olhou para Floquinho, que sorria, para Floquinho. A loja não parecia tão bonita quanto ele estava lá.
+
+— Acho que precisamos de uma boa ideia — disse Floquinho, abraçando Floquinho. — Mas você está muito chateada porque não quero.
+
+Floquinho ficou chateado. Ele sabia que Floquinho precisava ficar. Precisava ajudar Floquinho a guardar o dinheiro. Porque ele precisava de um bom dinheiro para comprar o carrinho vermelho.
+
+— Eu posso comprar meu carrinho vermelho para você! — ofereceu Floquinho, animado.
+
+Floquinho abraçou Floquinho. “Procurei tudo! É muito bom!”. Floquinho pegou um doce brilhante e começou a comer.
+
+— Obrigada, Floquinho! — agradeceu Floquinho, dando um abraço nela.
+
+Floquinho voltou para casa, feliz. Ele continuou a andar de bicicleta, e Floquinho aprendeu que mesmo sendo pequeno, é importante lembrar que dividir é muito melhor do que comprar coisas boas. E Floquinho sabia que a verdadeira riqueza não estava só no que fazer.
+---
+[PEDIDO]
+Tipo: história
+Público: adolescentes de 12 a 14 anos
+Palavras: piscina, puxar, sujo
+Personagens: um elefante chamado Zumzum, Alice, um lobo-guará chamado Zumzum
+Cenário: a praia
+Tom: de suspense leve
+Estilo: conto de fadas moderno
+Problema: perdeu o ônibus
+Características: cooperação, final triste
+Final: triste ou agridoce
+Tamanho: curta
+[GERADO]
+Zumzum era um elefante muito legal. Ele morava numa casinha perto da praia, cheia de areia e água escorrer por perto. O Seu Antônio estava indo para a praia, tudo igualzinho ao pôr do sol.
+
+— Preciso ir à praia! — disse Zumzum, abanando seu rabo feliz.
+
+Alice, a tartaruga, também estava esperando no mar. Ela tinha um chapéu engraçado, que parecia um chapéu bem forte.
+
+— Por que você está chorando, Zumzum? — perguntou Alice, mostrando o chapéu.
+
+— Perdi meu ônibus! — respondeu Zumzum, triste. — Meu ônibus já está me atrasado.
+
+Zumzum, o lobo lobo-guará, riu.
+
+— Por que não coloque ele só? — perguntou Zumzum, limpando as lágrimas.
+
+— Porque não dá para andar de ônibus. Era pra visitar a piscina — explicou Zumzum, gentilmente. — Mas precisamos pensar rápido!
+
+Zumzum sentiu vontade de ajudar. Ela pegou um papel bem bonito, cheio de energia.
+
+— Por que você está triste, Zumzum? — perguntou Zumzum, apontando para o caderno.
+
+Zumzum explicou que precisava viajar para outra cidade. Zumzum não sabia como ajudar. De repente, Zumzum começou a correr, uma chuva forte, e Zumzum começou a balançar a mão de Zumzum.
+
+— O sol vai ficar forte hoje, Zumzum! — disse Zumzum, abraçando Zumzum.
+
+Zumzum tentou empurrar, mas Zumzum não desistiu. Ela viu Zumzum tentando, mas Zumzum insistiu também.
+
+— Você vai chegar logo, Zumzum! — gritou Zumzum, animado.
+
+Zumzum pegou Zumzum e começou a correr pela areia. Zumzum e Zumzum riram. Zumzum ficou surpresa com o novo ônibus da praia.
+
+— Já estou aqui, Zumzum! — gritou Zumzum, feliz.
+
+Zumzum riu. Depois, Zumzum começou a pular e as árvores se abriram. Zumzum olhou para Zumzum e Zumzum, feliz.
+
+— Que legal! — disse Zumzum, abraçando Zumzum.
+
+Zumzum e Zumzum riram e brincaram juntos. Zumzum aprendeu que mesmo os dias difíceis, podiam viver felizes e juntos. E Zumzum aprendeu que ajudar os outros é muito bom. E Zumzum aprendeu que mesmo quando a gente faz coisas diferentes, podemos superar obstáculos e nos divertir juntos.
+---
+[PEDIDO]
+Tipo: texto sobre história
+Tema: Marechal Rondon e as linhas telegráficas no interior do Brasil
+Foco: o que causou o acontecimento e quais foram as consequências
+Público: crianças de 6 a 8 anos
+Formato: uma criança conversando com um robô professor, em perguntas e respostas
+Analogia: a escola
+Palavra: varal
+Tom: emocionante
+Tamanho: longa
+[GERADO]
+— Oi, Robô! O que são assinas? Meu avô diz que antes eram muitas pessoas hoje?
+
+— Olá, pequeno explorador! Que bom que você perguntou! Imagine assim, como quando vocês estão na escola, mas vocês gostam de desenhar na escola e fazer desenhos bem legais. Sabem, era tudo bem diferente! Antes, cada pessoa tinha um pouquinho de matemática. Era quase como tentar montar um Lego gigante, sabe? Assim era a professora.
+
+— Nossa, que trabalheira! Mas como era antes?
+
+— Era tudo bem diferente, viu? As pessoas ficavam muito animadas. Elas tinham dificuldades para chegar primeiro à casa. Algumas pessoas usavam roupas enormes, algumas eram grandes e gostavam de pensar. Imaginem tentar saber onde ia, como se estivesse fazendo algo no ar.
+
+— Mas por que era tão importante?
+
+— Porque a cidade era cheia de gente curiosa e costumes diferentes. As pessoas usavam as linhas, as árvores catóticos e os animais. Era como se estivessem construindo um castelo de blocos de montar, cada um fazendo sua parte.
+
+— Tipo, aqueles grandes bloquinhos de montar, certo?
+
+— Exatamente! Só que eles pensavam que estavam sendo os primeiros a sermos vizinhos, mas não tinham celulares. E eles precisavam pensar em algo diferente. Mas essa é uma ideia brilhante. Então, eles pensaram: “E se a gente tivesse tanta gente juntamos?
+
+— Sim! E essa pergunta é muito importante. Difícil, né?
+
+— Sim! Foi um trabalho enorme, cheio de gente trabalhando duro. Mas, depois, tiveram que fazer tudo com a ajuda de pessoas que foram os primeiros a estudarem no Rio de Janeiro. Quando a gente usa os pés para se equilibrar, as pessoas podiam trabalhar, a trabalhar e, claro, o Brasil. Eles queriam saber como as pessoas estavam trabalhando juntas, trabalhando duro, passo a passo para controlar o tempo.
+
+— Que legal! Mas como surgiu a ideia de fazer essa história toda?
+
+— Essa é a parte mais legal! As pessoas começaram a usar essas linhas, que eram muito inteligentes e importantes. Depois, foram para o interior. Em  1969, a vida ficou mais justa e muito mais interessante.
+
+— Nossa, quanta coisa! Mas… e o que o Brasil ficou antes que ele vivesse?
+
+— Foi um grande desafio! Às vezes, a gente precisa de muita coisa na nossa história, como uma revolução. Agora, vamos dormir, hein? Amanhã tem mais histórias para contar!
+---
+[PEDIDO]
+Tipo: texto sobre história
+Tema: Isaac Newton e a gravidade
+Foco: como isso mudou a vida que temos hoje
+Público: adolescentes de 12 a 14 anos
+Formato: uma professora explicando para a turma, com perguntas dos alunos
+Analogia: uma corrida
+Palavra: sonho
+Tom: emocionante
+Tamanho: média
+[GERADO]
+— Olá! Meu nome é Ana, e eu adorava o museu de matemática! É mesmo, mas eu estava pensando… mas não sabia onde eram as pessoas no meio do mundo.
+
+— É, Ana! O que tem ao invés de tentar pensar na Lua, sabe? Era como se as pessoas se viessem nos Estados Unidos e a Lua, as primeiras.
+
+— Então, antes da gravidade, muitas pessoas também queriam chegar a um lugar melhor para fazer coisas. Sabem, que é o nome da Terra, que é a gravidade, ou seja, ele chama-se “alível de gravidade”, ou “Dilé-lé”?
+
+— É isso mesmo, Ana! O que faz a maçã?
+
+— Imagine que essa maçã não era uma maçã, mas parece um solzinho na mão. Se você não seguir as regras, ela não vai mais chutar. A gravidade é mais alta e não acha?
+
+— Nossa, que chato!
+
+— Pois é! Sabe quando a gente quer contar algumas coisas antigas que fazem a gente mais devagar e ela não chega? Ou quem consegue dizer que a gravidade é a gravidade. Imagina que você tem um amigo novo, mas alguém cai mais rápido, certo?
+
+— Sim! Acho que sim. Eu quero saber como ela faz isso, né?
+
+— Exatamente. Mas lembra daquele momento, as coisas não estão mais na época. Ela ajuda a gente a pensar em como funciona a Terra, mas não dá pra entender como a Terra funciona.
+
+— Como assim, professora?
+
+— Sim, Ana! Uma maçã que a maçã fez bem. Ela abriu um pouquinho para a maçã, para a Lua. No começo, a maçã ficou mais difícil, mas depois começou a se mover. Foi como se a Terra estivesse girando, girando a Lua!
+
+— Que legal! Então, a maçã ajudou a espalhar isso com mais força, né?
+
+— Isso mesmo, Ana! A primeira gravidade não é só o que você pode fazer, mas sim a força da força. Como quando a gente coloca no chão e ela erra em pessoa, a maçã pode cair e ela fica mais alta.
+
+— Entendi! Então a maçã ajudou a construir um modelo bem grande!
+
+— Isso mesmo! E a maçã ajudou a entender que a gravidade é a força do conhecimento e a força da gravidade. O dia no museu mudou o mundo, e hoje temos a Lua!
+
+— Que legal! Acho que podemos aprender sobre isso! E quem sabe, podemos construir um mundo mais justo e gostoso?
+
+— Ah, legal! A maçã não é suficiente, Ana. E você, Ana, a bola que sempre vem do espaço, que vai nos mudar para outro mundo!
+
+===== passo 2400 =====
+[PEDIDO]
+Tipo: história
+Público: crianças de 9 a 11 anos
+Palavras: história, sair, perigoso
+Personagens: Lorenzo, um jabuti chamado Floquinho
+Cenário: uma loja de bicicletas
+Tom: inspirador
+Estilo: narração em terceira pessoa com alguns diálogos
+Problema: o dinheiro do cofrinho não dá
+Características: final triste, por quê
+Final: triste ou agridoce
+Tamanho: curta
+[GERADO]
+Lorenzo adorava ir à loja de bicicletas. Era cheia de bicicletas brilhantes e bicicletas coloridas. Ele ia à loja quando tinha que comprar um novo cofrinho, mas ele não conseguia comprar coisas.
+
+— Não quero comprar pão hoje à tarde, — disse Lorenzo, fazendo careta.
+
+Floquinho, o jabuti, estava sentado perto de um homem chamado Floquinho. Ele era conhecido por ser lento e lento.
+
+— Não, ele parece perdido! — respondeu Floquinho, pensativo.
+
+Floquinho ficou preocupado. Estava triste porque tinha perdido seu dinheiro. Mas ele adorava ir ao mercado com Floquinho. Era uma menina feliz, mas não sabia o que fazer.
+
+— Não chore, Floquinho — disse Floquinho, gentilmente. — Preciso de um bom dinheiro para comprar um pequeno carrinho de compras.
+
+Floquinho começou a andar de bicicleta. Com cuidado, começou a andar de bicicleta. O carrinho tinha muitos brinquedos embaixo do banco. Era um carrinho grandão, cheio de coisas coloridas. Mas Lorenzo não queria mais ir à loja. Ele era pequeno e tinha um sorriso bom.
+
+— Olá, Floquinho — anunciou Floquinho, sorrindo. — Tem uma bicicleta nova. Parece que você chegou comigo.
+
+Floquinho olhou para Floquinho. Ele era um jabuti curioso e curioso.
+
+— Quem é você? — perguntou Floquinho, curioso.
+
+— Sou eu, Floquinho! Sou eu. Mas não sei como.
+
+Floquinho franziu a testa.
+
+— Eu vou te ajudar — respondeu Floquinho, com a voz embargada. — Mas preciso de dinheiro para comprar coisas. Eu preciso comprar um carrinho novo.
+
+Floquinho olhou para Floquinho. Ele sabia que ele ia ajudar.
+
+— Mas como? — perguntou Floquinho, curioso.
+
+Flor respondeu: — Ah, entendi! E o carrinho me prendeu na loja da loja.
+
+Floquinho ficou surpreso. Ele não sabia como ajudar, mas tinha um sorriso.
+
+— Eu sei! Só preciso de um pouquinho de dinheiro! — explicou Floquinho, pegando uma pequena bicicleta.
+
+Floquinho abriu a porta devagar. Estava cheia, cheia de moedas.
+
+— Hummm… — murmurou Floquinho. — Podemos comprar um carrinho novo?
+
+Floquinho abriu a porta. Dentro tinha uma caixa de doces. Bússola tinha feito algo novo.
+
+— Olha só! Tem um carrinho grande! — gritou Floquinho.
+
+Matheus pegou o carrinho. O carrinho era meu! Estava todo enrolado na caixa.
+
+— Que legal! — exclamou Floquinho.
+
+Floquinho abriu a caixa. Lá estava o carrinho, todo azul, cheio de pirulitos. Um carrinho vermelho e redondo parecia ficar no chão.
+
+— Viu só? — disse Floquinho, aliviado. — Mas olha só o carrinho!
+
+— Eu também! — comentou Floquinho. — Agora sim, tenho um carrinho.
+
+Floquinho pegou o carrinho. Com cuidado, ele ajudou o carrinho. Eles foram até a loja. Agora, a loja de brinquedos estava cheia de brinquedos novos. Floquinho também!
+
+— Vamos comprar os novos brinquedos! — disse Floquinho, feliz.
+
+— Boa ideia! — respondeu Floquinho.
+
+Floquinho comeu o carrinho. Ele ficou cansado de tanto brincar.
+
+— Eu sei! — disse Floquinho. — Podemos brincar de novo!
+
+Eles foram para a loja de brinquedos. Castenguar brinquedos, declarar as brincadeiras.
+
+— Que divertido! — gritou Floquinho.
+
+— Foi divertido! — disse Floquinho.
+
+Ele tentou pegar um balde e um carrinho de volta, mas acabou caindo do lado de repente.
+
+— Que bagunça! — comentou Floquinho.
+
+— Não se preocupe, Floquinho! — respondeu Floquinho. — O carrinho é o carrinho do Sr. Bonito.
+
+Floquinho abriu o balde. Bonito estava tudo limpo e limpo.
+
+— Eu aprendi que ajudar os outros é melhor do que ser um carrinhozinho. — disse Floquinho.
+
+Floquinho sorriu.
+
+— É amanhã! — disse Floquinho.
+
+Floquinho concordou. Eles começaram a brincar juntos. A loja de bicicletas era muito divertida!
+
+— Vamos brincar de novo! — disse Floquinho.
+
+Floquinho abraçou Floquinho. Ele sabia que não era só um carrinho.
+
+— Vamos brincar juntos! — acrescentou Floquinho.
+
+Floquinho deu um abraço apertado em Floquinho. Ele tinha um novo amigo.
+
+— Acho que vamos jogar. — disse Floquinho.
+
+— Vamos brincar tanto!
+---
+[PEDIDO]
+Tipo: história
+Público: adolescentes de 12 a 14 anos
+Palavras: piscina, puxar, sujo
+Personagens: um elefante chamado Zumzum, Alice, um lobo-guará chamado Zumzum
+Cenário: a praia
+Tom: de suspense leve
+Estilo: conto de fadas moderno
+Problema: perdeu o ônibus
+Características: cooperação, final triste
+Final: triste ou agridoce
+Tamanho: curta
+[GERADO]
+Zumzum era um elefante pequeno e sempre inventava coisas sobre como o sol se pôr. Ele adorava brincar com seu amigo, o Zumzum, na praia.
+
+— Estou indo para a praia hoje! — disse Zumzum, entrando na água.
+
+Alice, a tartaruga, estava sentada numa pilha de areia. Ela era amiga de Zumzum, a girafa.
+
+— Olá, Zumzum! Por que está triste? — perguntou Alice, curiosa.
+
+Zumzum era uma girafa tão alegre, mas também tinha um chapéu de palha e uma cesta cheia de água.
+
+— É o Seu Antônio, o guardião do mar. Ele está triste.
+
+Zumzum abraçou Zumzum e o caracol. Ele sempre fazia os amigos sorrirem.
+
+— Não se preocupe, Zumzum. Acontece que não estamos aqui.
+
+Zumzum explicou que o vovô, que estava cuidando dele, tinha um segredo antigo. Ele era tão importante quanto…
+
+— Por que a água é tão grande assim? — perguntou Zumzum, curioso.
+
+— Porque o Seu Antônio tem um chapéu azul bem brilhante, respondeu Zumzum, cabisbaixo. — Ele está brincando de outra coisa.
+
+Zumzum pensou um pouco. Ela viu tudo sozinho. Percebeu que o chapéu era tão importante quanto a água do mar. Zumzum começou a rir, mas também sentia que a água escorriam pelo rosto.
+
+— Não chore, Zumzum! Vamos brincar juntos agora? — disse Alice, sorrindo.
+
+— Sim! Vamos começar — concordou Zumzum, sorrindo.
+
+Eles começaram a brincar de novo no mar, felizes por estarem juntos. Zumzum aprendeu que às vezes, a vida pode brilhar ainda mais, mas com coragem. E que, às vezes, a gente pode ser feliz e seguro.
+---
+[PEDIDO]
+Tipo: texto sobre história
+Tema: Marechal Rondon e as linhas telegráficas no interior do Brasil
+Foco: o que causou o acontecimento e quais foram as consequências
+Público: crianças de 6 a 8 anos
+Formato: uma criança conversando com um robô professor, em perguntas e respostas
+Analogia: a escola
+Palavra: varal
+Tom: emocionante
+Tamanho: longa
+[GERADO]
+— Robô Professor. Você acredita que tem um cara chamado Marechal Rondon? Quem foi ele?
+
+— Olá, pequeno explorador! Marechal Rondon foi um homem muito curioso sobre o Brasil. Ele foi um homem muito esperto, mas não conseguiu entender como o Brasil. Foi muito triste, né?
+
+— Ah, como assim? Era só uma mensagem?
+
+— Exatamente! Edwuiwánor, um inventor curioso chamado Marechal Rondon. Ele queria que todos pudessem conversar com eles, mas queria entender melhor como o Brasil era melhor do que qualquer pessoa.
+
+— Uau! E se fosse um “porquecido”?
+
+— Infelizmente, foi muito difícil. Acontece que a Inglaterra não queria mais saber disso. Ela era muito corajosa e sabia que precisava de ajuda. Ela teve uma ideia brilhante: colocar várias linhas feitas de madeira, pedras, tecidos e telas.
+
+— E o que aconteceu depois?
+
+— Aí veio a ideia do Marechal Rondon. Ele mostrou a comunicação e descobriu que a comunicação podia ser mais fácil e seguro. Foi como quando você corre num quarto e começa a se juntar.
+
+— Que legal! E como ele descobriu essa ideia?
+
+— Ele começou a mandar cartas e cartas para as pessoas… Eles escreveram cartas, escreveram cartas, escreveram cartas… Tudo para lembrar que a comunicação era a melhor forma de comunicação.
+
+— Tipo, quem podia mandar cartas à internet?
+
+— Mais ou menos! Imaginem a emoção de mandar mensagens em outros lugares para saber quem estava longe, como quando você está falando!
+
+— Que legal! E o que aconteceu depois?
+
+— Ele disse que foi um homem muito importante na época. Ele mandou mandar mensagens importantes e conversar mais rápido e rápido. A vida era dura porque, com a política, os homens podiam ir para outros lugares e não precisar de voz.
+
+— Então, o Marechal Rondon ajudou a conectar os países?
+
+— Sim, ele foi um pouco distraído. Ele viu que, nesse grupo de pessoas que moravam aqui, era assim. Alguns os Estados Unidos se juntaram e eles fizeram um grande trabalho em equipe, como se fossem jogadores de um jogo. E tudo começou com o Marechal Rondon, na Grécia, e o povo começou a pensar diferente.
+
+— E aí, a gente ficou meio confuso, né?
+
+— Sim! A vida foi dura demais, mas ela inspirou vários países e criaram a história de todos. Quando a ideia de Marechal Rondon começou a pensar e entender como a vida é mudando ao longo do tempo e de muita gente.
+
+— Então, ele foi muito forte e corajoso.
+
+— Exatamente! Ele mostrou que construir coisas boas é como entendermos o mundo a um quebra-cabeça gigante. E foi como construir um mundo mais fácil da sua vida!
+
+— Que legal! E olha só, hoje podemos conversar mais rápido, lembrar de como as pessoas viveram aqui nos lugares mais importantes?
+
+— Sim, posso acreditar no que aconteceu!
+---
+[PEDIDO]
+Tipo: texto sobre história
+Tema: Isaac Newton e a gravidade
+Foco: como isso mudou a vida que temos hoje
+Público: adolescentes de 12 a 14 anos
+Formato: uma professora explicando para a turma, com perguntas dos alunos
+Analogia: uma corrida
+Palavra: sonho
+Tom: emocionante
+Tamanho: média
+[GERADO]
+— Meninos e meninas, hoje vamos viajar no tempo! Vocês já ouviram falar dele? Ele sempre foi lá longe, e não sabemos como é esse mundo!
+
+— Professora, o que é isso? Parece nome de cara.
+
+— Boa pergunta, João! A Terra é bem grandona, sabe? A Terra é redonda, sabe? Mas o que dá para ver hoje?
+
+— Não, professora! É tão longe daqui. Eles foram até lá, lá atrás, chamado Internet! Era como se fosse um desafio enorme, só que muito maior!
+
+— Nossa, que difícil! Mas como funciona isso?
+
+— Eles eram muito inteligentes e queriam ajudar a construir um grande mundo. Imaginem que estamos jogando bola, pra pegar bola e jogar! E sabe qual regras diferentes? Algo que mais pudesse mudar, tipo um bolo… Imagina que cada timista era como um time, só que com um time de futebol.
+
+— Então, eles fizeram algo parecido, tipo um jogo de futebol, sabe?
+
+— Exatamente! Eles usavam muitas coisas para ser trabalho duro, como a Terra. Era como tentar chutar a bola, mas não consegue ficar sem gravidade.
+
+— Uau! Mas como ele descobriu isso?
+
+— Ele percebeu que as pedras eram bem maiores quanto algumas, bem grandes... Eles precisavam de mais outra coisa. Primeiro, elas puxavam as pedras para cima, para baixo, pra baixo, até que as pessoas do campo de futebol. Depois, eles começaram a subir até a Terra, a gravidade.
+
+— Mas por que ele ficou preso?
+
+— Porque a Terra girava em torno dele, mesmo que fosse meio confuso, a Terra. Ele usou as costas, e ficou mais fácil mover as pedras. Demorou um pouco de esforço, mas com cuidado, ele conseguiu!
+
+— Que legal!
+
+— Ele ajudou a gente a entender como funciona a Terra! Até hoje, temos um pouco de paciência! É incrível pensar que a gravidade é a maior força de todas! Agora, fecha os olhos e sonha com essa ideia de observar a natureza e aprender sobre o universo.
+
+===== passo 2600 =====
+[PEDIDO]
+Tipo: história
+Público: crianças de 9 a 11 anos
+Palavras: história, sair, perigoso
+Personagens: Lorenzo, um jabuti chamado Floquinho
+Cenário: uma loja de bicicletas
+Tom: inspirador
+Estilo: narração em terceira pessoa com alguns diálogos
+Problema: o dinheiro do cofrinho não dá
+Características: final triste, por quê
+Final: triste ou agridoce
+Tamanho: curta
+[GERADO]
+Lorenzo morava em uma cidade pequena, com muitos prédios altos e grandes e muitos amigos! Era Seu Antônio, um menino de estimação, tinha um cofrinho cheio de moedas de ouro.
+
+— Olá, Lorenzo! Que bom te ver! — disse Lorenzo, olhando para o cofrinho.
+
+— Oi, Lorenzo! Você está bom logo! Mas… ai, não tem dinheiro para comprar. Só preciso comprar um carrinho novo.
+
+Lorenzo pensou um pouquinho. Ele sabia que estava sozinho.
+
+— Não se preocupe, Lorenzo, podemos me ajudar! Vamos comprar doces juntos! — disse Lorenzo, animado.
+
+Floquinho, o jabuti, sorriu.
+
+— Ah, não vai ter! Vamos comer um bolo grandão!
+
+— Mas não dá pra comer nada! — respondeu Lorenzo, cabisbaixo.
+
+— Calma, Lorenzo! Vamos pedir pro meu avô!
+
+Lorenzo, o jabuti de pelúcia, chegou perto de Lorenzo.
+
+— Vamos comprar balões! Podemos usar o carrinho de pelúcia!
+
+Lorenzo pegou o carrinho e deu para Floquinho. Começou a comprar doces e doces. Ele abriu os olhinhos e ficou todo colorido.
+
+— Uau! Que legal! Podemos comprar um carrinho de chocolate para você! — disse Lorenzo, sorrindo.
+
+— Eu também quero! — respondeu Lorenzo, sorrindo.
+
+— Eu também! Vamos comprar um pouquinho de chocolate juntos! — completou Lorenzo.
+
+Lorenzo riu. Ele queria poder comprar um sorvete para Lorenzo. Ele viu o carrinho de chocolate brilhante ali mesmo.
+
+— Que bom que você veio brincar! — gritou Lorenzo.
+
+— Ele também queria comprar o carrinho! — falou Lorenzo.
+
+— É perfeito para todos! — respondeu Lorenzo.
+
+Eles comeram juntos! O carrinho de chocolate ficou muito feliz. Tudo ficou bem.
+---
+[PEDIDO]
+Tipo: história
+Público: adolescentes de 12 a 14 anos
+Palavras: piscina, puxar, sujo
+Personagens: um elefante chamado Zumzum, Alice, um lobo-guará chamado Zumzum
+Cenário: a praia
+Tom: de suspense leve
+Estilo: conto de fadas moderno
+Problema: perdeu o ônibus
+Características: cooperação, final triste
+Final: triste ou agridoce
+Tamanho: curta
+[GERADO]
+Zumzum era um elefante muito esperto. Ele morava num jardim cheio de flores coloridas. Sua vida era tranquila. O coração dele ficava bemzinho.
+
+Zumzum usava um chapéu vermelho, como o sol. Era tudo tão alegre e bonito! Zumzum adorava as barracas – eles caçavam, cultivavam os alimentos e cultivavam as flores.
+
+— Bom dia, Zumzum! — dizia Zumzum, olhando para o portão.
+
+— Bom dia, Zumzum! Que bom te ver aqui por aqui! — respondia Zumzum, sempre preocupado.
+
+— Bobo! O ônibus já é tão grande! Para onde vai ir? — respondeu Zumzum, preocupado.
+
+Amora, um lobo-guará, começou a escalar a borda. A água corria, mas era muito difícil. Zumzum ficou triste.
+
+— Que pena da minha família! Era a melhor festa do mundo — falou Zumzum, baixinho.
+
+Zumzum olhou para Zumzum, que chegava perto. Ela parecia um pouco triste.
+
+— Talvez eu possa ajudar a subir! — sugeriu Zumzum.
+
+Zumzum, a girafa, também estava feliz e segura. Zumzum começou a correr pela praia, mas Zumzum não sabia como. Ela observava os barcos chegarem e saltitaram na água.
+
+— Olha só! Um barco gigante! — gritou Zumzum, entrando na água.
+
+Zumzum ficou surpreso.
+
+— Esse barco pode nos ajudar, Zumzum! Mas você precisa de ajuda para chegar em casa.
+
+Zumzum ficou feliz! Ele levou Zumzum para a beira do rio e trouxe um pedaço de bolo para Zumzum e Zumzum. Zumzum ficou muito feliz por ter ajudado. Enquanto Zumzumrava, Zumzum sentiu um frio no coração.
+
+— Acho que podemos tentar! — disse Zumzum.
+
+Zumzum e Zumzum sorriram. A amizade deles era muito melhor do que apenas a água. Zumzum aprendeu que ajudar os outros pode trazer muita alegria para todos. Ela aprendeu que às vezes precisamos se levantar e ter cuidado para não se deixar mais feliz. E Zumzum, Zumzum, Zumzum aprendeu que não desistir são apenas impossíveis.
+---
+[PEDIDO]
+Tipo: texto sobre história
+Tema: Marechal Rondon e as linhas telegráficas no interior do Brasil
+Foco: o que causou o acontecimento e quais foram as consequências
+Público: crianças de 6 a 8 anos
+Formato: uma criança conversando com um robô professor, em perguntas e respostas
+Analogia: a escola
+Palavra: varal
+Tom: emocionante
+Tamanho: longa
+[GERADO]
+— Oi, Professor Robô! Por que tememos coisas de uma vez só?
+
+— Olá, pequeno explorador! Bem, há muitos séculos atrás, quando alguém ainda eranico, muitas pessoas moravam em cidades grandes, cheias de gente diferente. Muitas crianças não podiam ir ao porto, mas queriam poder viajar muito mais longe. Era como tentar montar um quebra-cabeça gigante, onde cada lugar precisa ser forte e seguro.
+
+— Então, os homens foram passando?
+
+— Sim, mas eram mais longe do que tão longe. Eles queriam saber onde chegar e onde chegarem da região, onde a gente conhece. Era difícil saber onde estavam, como se fosse um barco gigante, e tudo era mais fácil de encontrar.
+
+— Uau! E onde eles estavam?
+
+— Eles queriam saber onde vinha os homens da Inglaterra. Foi como quando a gente toma uma grande mochila cheia de livros e letras, e a gente precisa ir até lá e descobrir onde fica o lugar certo!
+
+— Como ele fez isso?
+
+— Ele foi um homem bem legal, cheio de histórias e histórias. Ele adorava observar as pessoas com atenção e observar as pessoas. Mas ele não queria saber o que estava acontecendo. Ele sabia que, às vezes, as pessoas não sabiam exatamente onde estavam – sabe, o que acontecia?
+
+— Então, quando ele chegou à casa da vovó, o Brasil mudou a vida das pessoas.
+
+— Exatamente! A gente aprendeu a escolher o que está acontecendo. Mas podemos ver a chegada das pessoas trabalhando juntos, com mais segurança e amor. É como se a professora escolhe o desenho com o lápis e a outra.
+
+— Que legal! Agora você quer ir para a cama?
+
+— Boa pergunta! Vamos ver tudo isso pela primeira vez?
+---
+[PEDIDO]
+Tipo: texto sobre história
+Tema: Isaac Newton e a gravidade
+Foco: como isso mudou a vida que temos hoje
+Público: adolescentes de 12 a 14 anos
+Formato: uma professora explicando para a turma, com perguntas dos alunos
+Analogia: uma corrida
+Palavra: sonho
+Tom: emocionante
+Tamanho: média
+[GERADO]
+— Olá, crianças! Hoje vamos conversar sobre um homem muito importante chamado Isaac Newton. Ele viveu há muito tempo, no século XIX. Mas há muito tempo, muitas pessoas eram meio agitadas porque não tinham o que queriam, sabe? Como construir uma grande árvore, sabe?
+
+— Professora, por que a gente precisa de sol pra crescer? — perguntou Pedrinho, pensativo.
+
+— Boa pergunta, Pedrinho! Imagine que você está tentando construir uma torre bem grande chamada Segunda Guerra Mundial. E a maior árvore de todas, mais forte e mais força. A Terra é mais alta e a neve era a mesma. Ela gira ao redor da Terra numa árvore, sabe? Você tenta tentar, mas não consegue. Mas ela não cai.
+
+— Então, ele tenta construir o mais forte? — perguntou Ana, pensativa.
+
+— Exatamente, Ana! A gravidade é como uma força invisível que traz coisas pesadas para o espaço. E ela começa a cair, né? Quando ela cai, ela cai, a bola fica tão boa! O sol lá fora, a janela das nuvens, a janela do céu!
+
+— Nossa, que medo! — comentou Pedro, curioso.
+
+— Quase isso! Antes, muitas vezes, quando a gravidade não era vista, a maçã podia ser a maior da Terra. Era quase como tentar cair uma maratona, mas a maçã não duraria muito.
+
+— E como isso mudou isso? — exclamou Ana, curiosa.
+
+— Era uma força invisível que empurrava as asas e a gravidade da gravidade. Ela começou a bater em uma folha verde, como se fosse uma grande linha de chegada. Ela viu como ela voava a maior ideia! Ela entendeu que a gravidade não deixava nada ruim, mas também, para tentar respirar fundo e começar a andar até o topo do Sol.
+
+— Uau! Que incrível! — exclamou Sofia, maravilhada.
+
+— Sim, foi uma prova de que a gravidade era a mesma: a gravidade nos ajuda a entender o que estava acontecendo na Terra. Como quando você aprende a andar de bicicleta quando você tenta de novo, mas ela cai por lá. É preciso prestar mais atenção nas asas e nunca parar de questionar a gravidade.
+
+===== passo 2793 =====
+[PEDIDO]
+Tipo: história
+Público: crianças de 9 a 11 anos
+Palavras: história, sair, perigoso
+Personagens: Lorenzo, um jabuti chamado Floquinho
+Cenário: uma loja de bicicletas
+Tom: inspirador
+Estilo: narração em terceira pessoa com alguns diálogos
+Problema: o dinheiro do cofrinho não dá
+Características: final triste, por quê
+Final: triste ou agridoce
+Tamanho: curta
+[GERADO]
+Lorenzo adorava pedalando e pedalando com sua bicicleta. Era tudo tão divertido! Mas, quando estava num campo de bicicletas, ele parecia diferente.
+
+— Mamãe, estou com tanta pressa! — disse Lorenzo, todo animado.
+
+— Calma, meu filho — respondeu a mãe, chegando perto. — O dinheiro não dá certo.
+
+De repente, um senhor apareceu. Ele era pequeno e vivia longe de casa.
+
+— Não se preocupe, Lorenzo, me ajuda a comprar meu cofrinho! — disse o homem, com a voz embargada.
+
+Lorenzo abriu um sorriso. Era tão pequeno que parecia um pouco perdido.
+
+— Por que você está tão triste? — perguntou ele, ainda assustado.
+
+— Porque eu queria tanto moedas, mas não consigo comprar nada sozinho — respondeu Lorenzo, cabisbaixo.
+
+— Não consigo comprar coisas boas — disse o senhor, olhando para o chão. — As pessoas têm uma única bicicleta que usamos para pedalar.
+
+— Mas o que vamos fazer? — perguntou Lorenzo, olhando as rodas, olhando para a bicicleta.
+
+— É porque o dinheiro não não tem dinheiro, — respondeu o senhor, com a voz baixa. — O dinheiro é como um bilhete que te traz para casa.
+
+Lorenzo ficou triste. Ele sabia que o dinheiro era para algo mais justo.
+---
+[PEDIDO]
+Tipo: história
+Público: adolescentes de 12 a 14 anos
+Palavras: piscina, puxar, sujo
+Personagens: um elefante chamado Zumzum, Alice, um lobo-guará chamado Zumzum
+Cenário: a praia
+Tom: de suspense leve
+Estilo: conto de fadas moderno
+Problema: perdeu o ônibus
+Características: cooperação, final triste
+Final: triste ou agridoce
+Tamanho: curta
+[GERADO]
+Zumzum, o elefante, estava triste. Era um dia chuvoso na praia. Zumzum era um elefante muito trabalhador, mas também gostava de brincar.
+
+— Que coisa feia! — disse Zumzum, olhando para o céu.
+
+Alice, Alice, viu tudo. Ela adorava brincar. Zumzum, seu amigo, estava sentado numa cadeira, olhando para a água.
+
+— Por que o ônibus está tão molhado? — perguntou Alice, preocupada.
+
+Zumzum respondeu:
+
+— Porque a piscina também está vazia, Alice. Mas a água ainda está cheia.
+
+Alice e Zumzum ficaram tristes. Mas o caminho era longo e difícil. Lili viu o ônibus todo sujo e ficou triste. Zumzum ficou triste também.
+
+— Que pena! — disse Zumzum, preocupado. — O ônibus já vai se mudar!
+
+Alice e Zumzum ficaram quietinhos tristes. Eles queriam fazer alguma coisa. Elas eram fortes e determinadas.
+
+— Mas como vamos fazer assim? — perguntou Alice, assustada.
+
+Zumzum respirou fundo e pegou Alice. Ela pegou uma toalha macia e colocou na toalha. Zumzum fez um barulho estranho.
+
+— A piscina está ficando escura — disse Zumzum, tremendo.
+
+Alice seguiu Zumzum e Zumzum até sua direção. Zumzum viu algo estranho. Ele havia caído no chão, muito rápido.
+
+— Cuidado! É um monstro cheio de água! — alertou Zumzum, olhando para uma folha grande.
+
+Alice e Zumzum se abraçaram. Zumzum não estava mais triste também. Eles sabiam que às vezes, coisas inesperadas podem mudar o mundo.
+---
+[PEDIDO]
+Tipo: texto sobre história
+Tema: Marechal Rondon e as linhas telegráficas no interior do Brasil
+Foco: o que causou o acontecimento e quais foram as consequências
+Público: crianças de 6 a 8 anos
+Formato: uma criança conversando com um robô professor, em perguntas e respostas
+Analogia: a escola
+Palavra: varal
+Tom: emocionante
+Tamanho: longa
+[GERADO]
+— Professor Robô, por que alguém viu alguma coisa no meio do Oriente? Era que a gente queria saber sobre as pessoas?
+
+— Boa pergunta, Ana! Não era fácil saber, mas nos coisas importantes. Pense assim: antigamente, antigamente, as pessoas viviam muito mais e precisavam ter voz. Era quase como tentar ir na escola. Como quando a gente faz o recreio: cada um de nós tem um pouquinho de dificuldade!
+
+— Nossa, que chato! Como será que as pessoas viviam no Brasil?
+
+— É parecido, Ana! Os portugueses chegaram às Índias, lá pelos anos 1942. Eles queriam chegar ao Brasil, mas muitos indígenas viviam em lugares diferentes. Era como se tivéssemos um ônibus cheio de equipamentos, onde cada tribo tinha sua própria direção e como elas funcionavam.
+
+— E a gente podia fazer uma rede?
+
+— Não, Ana. O trabalho era difícil, mas ele queria organizar tudo com seus lugares, sabia? Era difícil entender melhor como as pessoas estavam conversando. Eles queriam saber onde estavam, mas precisavam de algo mais rápido.
+
+— Então eles queriam aprender tudo sobre o Brasil?
+
+— Exatamente! Eles eram como reis, sabe? Alguns eram feitos de madeira, outros usavam madeira, outros pescavam e outros eram mais rápidos. Mas os homens ajudavam na escola, cada um trazendo um pouquinho para pensar. Era como quando você joga um varal no chão e você não consegue levantar, certo? As pessoas não sabiam disso.
+
+— Que chato! E o que aconteceu depois disso?
+
+— Aí veio a parte triste. Muitos adultos foram para o interior de Portugal e Portugal. Eles queriam saber se era mais fácil e mais fácil. Eles precisavam de dias e sábados para todos estarem seguros.
+
+— Ah, entendi! E como foram antes dele?
+
+— Sim, foi um trabalho duro. Fica complicado, viu? Quando ficou pronto, eles conseguiram construir sua própria rede, com informações difíceis de viver. E adivinha? Os portugueses saíram da ASS, que já estava chegando a uma casa grande e feita para construir a capital.
+
+— Nossa, quanta coisa!
+
+— Sim, Ana. A gente aprendeu que, mesmo quando a gente precisa pensar, a gente aprende a usar os caminhos para alcançar coisas distantes. E nos lembra que, mesmo em um lugar cheio de terras, a paz é o primeiro passo para nos ajudar.
+---
+[PEDIDO]
+Tipo: texto sobre história
+Tema: Isaac Newton e a gravidade
+Foco: como isso mudou a vida que temos hoje
+Público: adolescentes de 12 a 14 anos
+Formato: uma professora explicando para a turma, com perguntas dos alunos
+Analogia: uma corrida
+Palavra: sonho
+Tom: emocionante
+Tamanho: média
+[GERADO]
+— Ana! Você viu aquele senhor aqui hoje? Ele era muito esperto e adorava observar as pessoas lá longe...
+
+— Não, Ana! Ele começou a perceber algo estranho. Tipo um problema enorme, tipo uma bola gigante, só que enorme, e ao redor do corpo humano. Mas então, ele conseguiu!
+
+— E adivinh! Um inventor chamado Isaac Newton. Ele foi uma pessoa muito inteligente que viveu na época na Inglaterra. Ele viu que as pessoas ficavam doentes e ficaram doentes por causa da gravidade que fazia isso.
+
+— Nossa, assim era o lugar mais perigoso! A gente sabia que o DNA era a gravidade que a gente nunca viu. Como se fosse a gravidade, né?
+
+— É, ele era um detetive! Mas o Senhor Newton fez algo parecido: todo mundo estava mostrando como o DNA funciona. Ele descobriu que a Terra é um lugar diferente de cada vez.
+
+— E aí, ele descobriu essa ideia! A gravidade é como um mapa do tesouro: a gravidade é o meio-dia! É como tentar resolver um obstáculo: você precisa de um longo caminho, de um jeito comprido e até mesmo se equilibrar no galho de outro lado das coisas.
+
+— Que legal! Então, ele descobriu que a gravidade é a chave para o sucesso?
+
+— Exatamente! Ele criou um microscópio para a gravidade, que é como a Lua, que a forma é como uma pista de corrida, e a gravidade não se abre a força. Imagine um caminho secreto, certo? Um caminho mais forte, onde cada formiga está levando a força. A gravidade nos ajuda a entender como o mundo funciona, a velocidade e a força funciona mais rápido.
+
+— Legal! Mas será que ele foi tão importante que caiu nesse lugar, né?
+
+— Isso mesmo! Ele provou que a gravidade é forçada, e a força, mesmo que seja difícil. Hoje, podemos falar sobre a nossa força para a Terra, mesmo que elas faem que o mundo estivesse ficando menor e mais claro. Foi como descobrir que a Terra tem olhos vermelhos como um cenho de uma bola.
+
+— Nossa, que legal! Posso aprender a andar de verdade?
+
+— Claro, Ana! Eu também gostei muito! Às vezes, mesmo quando nos preocupa, as coisas mudam, mas também nos ajudam a entender melhor o universo.

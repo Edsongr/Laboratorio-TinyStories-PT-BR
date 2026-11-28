@@ -1,0 +1,16 @@
+{
+  "init": "runs/estudo3ep_3M/final.pt",
+  "modelo": "3M",
+  "prompt_style": "compacto",
+  "exemplos_treino": 29764,
+  "exemplos_eval": 1979,
+  "descartados_por_tamanho": {
+    "train": 236,
+    "eval": 21
+  },
+  "epochs": 3.0,
+  "total_steps": 2793,
+  "batch_size": 32,
+  "lr_max": 0.0002,
+  "seed": 1337
+}

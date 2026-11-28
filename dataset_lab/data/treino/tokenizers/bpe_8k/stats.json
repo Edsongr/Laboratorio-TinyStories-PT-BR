@@ -1,0 +1,42 @@
+{
+  "nome": "bpe_8k",
+  "vocab_size": 8192,
+  "amostra_mb": 300,
+  "textos_amostra": 245316,
+  "special_tokens": [
+    "<|endoftext|>",
+    "<|pad|>",
+    "<|pedido|>",
+    "<|resposta|>"
+  ],
+  "validacao": {
+    "gerados": {
+      "docs": 2000,
+      "tokens_por_palavra": 1.423,
+      "bytes_por_token": 4.302,
+      "tokens_por_doc_mediana": 412,
+      "tokens_por_doc_p95": 803,
+      "docs_acima_512": 0.3185,
+      "docs_acima_1024": 0.001
+    },
+    "historinhas": {
+      "docs": 2000,
+      "tokens_por_palavra": 1.395,
+      "bytes_por_token": 4.355,
+      "tokens_por_doc_mediana": 222,
+      "tokens_por_doc_p95": 420,
+      "docs_acima_512": 0.01,
+      "docs_acima_1024": 0.0
+    },
+    "tinystories": {
+      "docs": 2000,
+      "tokens_por_palavra": 1.35,
+      "bytes_por_token": 4.316,
+      "tokens_por_doc_mediana": 189,
+      "tokens_por_doc_p95": 456,
+      "docs_acima_512": 0.032,
+      "docs_acima_1024": 0.0
+    }
+  },
+  "segundos": 12.7
+}
