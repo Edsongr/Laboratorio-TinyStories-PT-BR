@@ -41,7 +41,7 @@ Também existe a família `largura` (8 camadas em todos os modelos, variando só
 
 A análise completa está em [analise.md](analise.md). Os gráficos estão no [relatório online](https://edsongr.github.io/Laboratorio-TinyStories-PT-BR/relatorio/relatorio.html) (o arquivo é o [relatorio/relatorio.html](relatorio/relatorio.html); Ctrl+P exporta em PDF).
 
-| Modelo | Perda de validação (pré-treino) | Perda (SFT) | Nota média do avaliador LLM (1 a 5) | Coerência | Adequação ao público | Palavras pedidas usadas |
+| Modelo | Perda de validação (pré-treino, gerados) | Perda (SFT) | Nota média do avaliador LLM (1 a 5) | Coerência | Adequação ao público | Palavras pedidas usadas |
 |---|---|---|---|---|---|---|
 | 1M | 2,919 | 2,732 | 1,77 | 1,21 | 2,01 | 23% |
 | 3M | 2,407 | 2,251 | 2,25 | 1,82 | 2,49 | 28% |
@@ -51,6 +51,20 @@ A análise completa está em [analise.md](analise.md). Os gráficos estão no [r
 | 22M | 1,742 | 1,631 | 2,97 | 2,33 | 3,37 | 42% |
 | 33M | 1,691 | 1,579 | 3,03 | 2,39 | 3,48 | 43% |
 | referência (texto do gerador) | | | 4,51 | 4,26 | 4,86 | 96% |
+
+**Perda de validação do pré-treino por fonte** (entropia cruzada por token, no último passo, em textos nunca vistos):
+
+| Modelo | Gerados (Gemma 3) | Historinhas | TinyStories-pt-BR |
+|---|---|---|---|
+| 1M | 2,919 | 2,419 | 2,221 |
+| 3M | 2,407 | 1,953 | 1,823 |
+| 7M | 2,050 | 1,654 | 1,570 |
+| 9M | 1,997 | 1,614 | 1,534 |
+| 13M | 1,886 | 1,524 | 1,458 |
+| 22M | 1,742 | 1,412 | 1,365 |
+| 33M | 1,691 | 1,370 | 1,330 |
+
+A primeira tabela usa o split dos gerados, o mais difícil das três fontes: os textos são mais longos e variados, com 4 faixas etárias e textos sobre história. Os pedidos da bateria de avaliação também seguem o estilo dos gerados.
 
 - **A qualidade cresce com o tamanho, sem saltos bruscos.** O maior ganho acontece até o 7M. Os pares 7M × 9M e 22M × 33M ficam estatisticamente empatados.
 - **Gramática vem antes de coerência**, como no TinyStories. Nenhum modelo testado escreve textos coerentes de forma consistente.
